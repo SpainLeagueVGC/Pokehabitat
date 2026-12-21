@@ -440,6 +440,10 @@ button{
  .team-analysis-table th:first-child,.team-analysis-table td:first-child{width:52px!important}
 }
 .team-slot-top .team-slot-item{display:block!important;visibility:visible;opacity:1;flex-shrink:0}
+
+/* Item icons must fit the dedicated left-hand slot without being covered by the Pokemon sprite */
+.team-slot .team-slot-item{display:block!important;visibility:visible!important;opacity:1!important;width:38px!important;height:38px!important;max-width:38px!important;max-height:38px!important;object-fit:contain!important;position:relative;z-index:2}
+@media(max-width:520px){.team-slot .team-slot-item{width:27px!important;height:27px!important;max-width:27px!important;max-height:27px!important}}
 </style>
 </head>
 
