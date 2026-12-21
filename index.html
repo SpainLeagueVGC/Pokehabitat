@@ -348,9 +348,8 @@ button{
 
 /* Fichas visuales: tipos, estadísticas y movimientos */
 .type-list{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:7px 0}
-.type-chip{display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border:2px solid #244b32;border-radius:6px;color:#fff;font-size:11px;font-weight:700;text-shadow:1px 1px 0 #183c2b;box-shadow:inset 0 1px 0 #ffffff66}
-.type-chip .type-symbol{font-size:14px;line-height:1}
-.type-normal{background:#9b9b70}.type-fire{background:#d85b35}.type-water{background:#398bbd}.type-electric{background:#c59b19}.type-grass{background:#55944c}.type-ice{background:#68aeb8}.type-fighting{background:#a63d35}.type-poison{background:#9856a2}.type-ground{background:#b18a4d}.type-flying{background:#7d83c7}.type-psychic{background:#d45b88}.type-bug{background:#87952e}.type-rock{background:#9b8545}.type-ghost{background:#665b91}.type-dragon{background:#6250bd}.type-dark{background:#5b514b}.type-steel{background:#788b9a}.type-fairy{background:#cf82ad}
+.type-chip{display:inline-flex;align-items:center;justify-content:center;padding:4px 10px;border:0;border-radius:50px;color:#fff;font-size:11px;font-weight:700;line-height:1.35;text-shadow:none;box-shadow:none;white-space:nowrap}
+.type-normal{background:#9A9A78}.type-fire{background:#E66B3D}.type-water{background:#6390F0}.type-electric{background:#F2C94C;color:#fff}.type-grass{background:#7AC74C}.type-ice{background:#96D9D6}.type-fighting{background:#C22E28}.type-poison{background:#A33EA1}.type-ground{background:#E2BF65}.type-flying{background:#A98FF3}.type-psychic{background:#F95587}.type-bug{background:#A6B91A}.type-rock{background:#B6A136}.type-ghost{background:#735797}.type-dragon{background:#5060E1}.type-dark{background:#705746}.type-steel{background:#B7B7CE}.type-fairy{background:#D685AD}
 .stat-grid{display:grid;gap:9px}
 .stat-row{display:grid;grid-template-columns:112px minmax(0,1fr) 32px;align-items:center;gap:8px;font-size:12px}
 .stat-track{height:11px;background:#c4d6ad;border:1px solid #789c68;border-radius:8px;overflow:hidden}
@@ -619,10 +618,10 @@ const typeInfo={
 const typeColors={normal:"#9b9b70",fire:"#d85b35",water:"#398bbd",electric:"#c59b19",grass:"#55944c",ice:"#68aeb8",fighting:"#a63d35",poison:"#9856a2",ground:"#b18a4d",flying:"#7d83c7",psychic:"#d45b88",bug:"#87952e",rock:"#9b8545",ghost:"#665b91",dragon:"#6250bd",dark:"#5b514b",steel:"#788b9a",fairy:"#cf82ad"};
 function typeBadge(raw){
   const key=String(raw||"").toLowerCase();
-  const info=typeInfo[key]||[key||"Tipo","◆"];
+  const info=typeInfo[key]||[key||"Tipo",""];
   const badge=document.createElement("span");
   badge.className="type-chip type-"+key;
-  badge.innerHTML='<span class="type-symbol" aria-hidden="true">'+info[1]+'</span><span>'+info[0]+'</span>';
+  badge.textContent=info[0];
   return badge;
 }
 function categoryInfo(raw){
@@ -678,8 +677,7 @@ function showTab(tab){
       const head=document.createElement("div");head.className="move-head";
       const name=document.createElement("strong");name.className="move-name";name.textContent=m.name||"Movimiento";head.appendChild(name);
       if(m.type){
-        const info=typeInfo[String(m.type).toLowerCase()]||[m.type,"◆"];
-        const badge=document.createElement("span");badge.className="move-type";badge.style.background=typeColors[String(m.type).toLowerCase()]||"#687b69";badge.textContent=info[0];head.appendChild(badge);
+        const badge=typeBadge(m.type);head.appendChild(badge);
       }
       const cat=categoryInfo(m.category);const category=document.createElement("span");category.className="move-category";
       category.innerHTML='<span class="category-icon" aria-hidden="true">'+cat[1]+'</span>'+cat[0];head.appendChild(category);
