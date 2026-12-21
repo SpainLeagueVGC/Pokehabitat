@@ -22898,7 +22898,7 @@
     "number": 42,
     "name": "Klefki",
     "habitats": [
-      1
+      5
     ],
     "form": null,
     "nationalDex": 707,
@@ -64229,7 +64229,7 @@
     "number": 112,
     "name": "Flamigo",
     "habitats": [
-      3
+      2
     ],
     "form": null,
     "nationalDex": 973,
@@ -65924,7 +65924,7 @@
     "number": 115,
     "name": "Garganacl",
     "habitats": [
-      3
+      2
     ],
     "form": null,
     "nationalDex": 934,
@@ -71295,7 +71295,7 @@
     "number": 123,
     "name": "Emboar",
     "habitats": [
-      3
+      1
     ],
     "form": null,
     "nationalDex": 500,
@@ -72044,7 +72044,7 @@
     "number": 124,
     "name": "Infernape",
     "habitats": [
-      3
+      1
     ],
     "form": null,
     "nationalDex": 392,
@@ -73487,7 +73487,7 @@
     "number": 126,
     "name": "Blaziken",
     "habitats": [
-      3
+      1
     ],
     "form": null,
     "nationalDex": 257,
@@ -77399,7 +77399,7 @@
     "number": 133,
     "name": "Passimian",
     "habitats": [
-      3
+      2
     ],
     "form": null,
     "nationalDex": 766,
