@@ -11911,7 +11911,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/rotom.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "rotom"
   },
   {
     "number": 22,
@@ -36395,7 +36397,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/slowbro-galar.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/slowbro-galar.png",
+    "spriteSource": "manifest",
+    "spriteKey": "slowbro-galar"
   },
   {
     "number": 64,
@@ -59138,7 +59142,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/persian-alola.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/persian-alola.png",
+    "spriteSource": "manifest",
+    "spriteKey": "persian-alola"
   },
   {
     "number": 103,
@@ -80967,7 +80973,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/raichu-alola.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/raichu-alola.png",
+    "spriteSource": "manifest",
+    "spriteKey": "raichu-alola"
   },
   {
     "number": 139,
@@ -87020,7 +87028,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/tauros-paldeacombat.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/tauros-paldeacombat.png",
+    "spriteSource": "manifest",
+    "spriteKey": "tauros-paldea"
   },
   {
     "number": 150,
@@ -95107,7 +95117,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/avalugg-hisui.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/avalugg-hisui.png",
+    "spriteSource": "manifest",
+    "spriteKey": "avalugg-hisui"
   },
   {
     "number": 165,
@@ -125613,7 +125625,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/arcanine-hisui.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "arcanine-hisui"
   },
   {
     "number": 214,
@@ -127538,7 +127552,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/decidueye-hisui.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/decidueye-hisui.png",
+    "spriteSource": "manifest",
+    "spriteKey": "decidueye-hisui"
   },
   {
     "number": 217,
@@ -130053,7 +130069,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/zoroark-hisui.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/zoroark-hisui.png",
+    "spriteSource": "manifest",
+    "spriteKey": "zoroark-hisui"
   },
   {
     "number": 221,
@@ -133683,7 +133701,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/ninetales-alola.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "ninetales-alola"
   },
   {
     "number": 226,
@@ -137062,7 +137082,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/slowking-galar.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/slowking-galar.png",
+    "spriteSource": "manifest",
+    "spriteKey": "slowking-galar"
   },
   {
     "number": 231,
@@ -151884,7 +151906,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/stunfisk-galar.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/stunfisk-galar.png",
+    "spriteSource": "manifest",
+    "spriteKey": "stunfisk-galar"
   },
   {
     "number": 259,
@@ -152532,7 +152556,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/samurott-hisui.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/samurott-hisui.png",
+    "spriteSource": "manifest",
+    "spriteKey": "samurott-hisui"
   },
   {
     "number": 260,
@@ -153704,7 +153730,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/typhlosion-hisui.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "typhlosion-hisui"
   },
   {
     "number": 262,
@@ -155490,7 +155518,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/goodra-hisui.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/goodra-hisui.png",
+    "spriteSource": "manifest",
+    "spriteKey": "goodra-hisui"
   },
   {
     "number": 265,
@@ -156347,7 +156377,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/indeedee.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "indeedee"
   },
   {
     "number": 267,
