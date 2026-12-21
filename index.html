@@ -382,16 +382,16 @@ button{
 .matchup-team-resist{background:#26733c;color:#fff;font-weight:900;font-size:15px;outline:2px solid #174b28;outline-offset:-2px}
 
 /* Team slots styled like the reference team cards */
-.team-slot{position:relative;min-width:0;min-height:0;padding:10px 7px 8px;background:#dce8f3;border:0;border-radius:22px;box-shadow:none;color:#17384b;display:flex;flex-direction:column;align-items:center;gap:4px}
+.team-slot{position:relative;min-width:0;min-height:0;padding:10px 7px 8px;background:linear-gradient(#faffed,#dcebc7);border:3px solid #6b9868;border-radius:22px;box-shadow:0 3px 0 #47734c;color:#244b32;display:flex;flex-direction:column;align-items:center;gap:4px}
 .team-slot-top{width:100%;height:100px;display:grid;grid-template-columns:42px 1fr 30px;align-items:center;justify-items:center}
 .team-slot-item{width:38px;height:38px;object-fit:contain;image-rendering:pixelated}
 .team-slot-sprite{width:100px!important;height:94px!important;object-fit:contain;image-rendering:pixelated}
-.team-slot-remove{align-self:start;margin:0!important;padding:0!important;width:28px;height:28px;border:0!important;background:transparent!important;color:#36586a!important;font-size:30px!important;line-height:24px;border-radius:0!important}
-.team-slot-name{font-size:17px!important;color:#17384b;margin:0 0 2px!important}
+.team-slot-remove{align-self:start;margin:0!important;padding:0!important;width:28px;height:28px;border:0!important;background:transparent!important;color:#47734c!important;font-size:30px!important;line-height:24px;border-radius:0!important}
+.team-slot-name{font-size:17px!important;color:#244b32;margin:0 0 2px!important}
 .team-slot-types{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;width:100%}
 .team-slot-types .type-chip{min-width:82px;padding:6px 9px;border-radius:20px;font-size:12px}
-.team-slot-detail{font-size:13px;color:#36586a;line-height:1.35;min-height:17px}
-.team-slot-nature{font-size:13px;color:#126080;font-weight:700;line-height:1.4;margin:3px 0}
+.team-slot-detail{font-size:13px;color:#45664b;line-height:1.35;min-height:17px}
+.team-slot-nature{font-size:13px;color:#26703d;font-weight:700;line-height:1.4;margin:3px 0}
 .team-slot-actions{display:flex;gap:5px;justify-content:center;flex-wrap:wrap}
 .team-slot-actions button{margin:2px;padding:5px 8px;font-size:10px}
 .team-slot-empty{justify-content:center;min-height:210px}
@@ -400,11 +400,11 @@ button{
 .team-analysis-scroll{overflow:visible!important}
 .team-analysis-table{min-width:0!important;width:100%!important;table-layout:fixed;font-size:clamp(7px,2.1vw,10px)!important}
 .team-analysis-table th,.team-analysis-table td{padding:4px 1px!important;white-space:normal!important;overflow-wrap:anywhere}
-.team-analysis-table th:first-child,.team-analysis-table td:first-child{width:72px}
+.team-analysis-table th:first-child,.team-analysis-table td:first-child{width:62px}
 .team-analysis-table th:nth-last-child(-n+2),.team-analysis-table td:nth-last-child(-n+2){width:29px}
 .team-analysis-pokemon-head{width:auto!important;min-width:0!important;height:43px!important}
 .team-analysis-pokemon-head img{width:100%!important;height:40px!important;object-fit:contain}
-.team-analysis-type-cell .type-chip{width:68px!important;min-width:68px!important;height:23px!important;font-size:9px!important;padding:1px!important}
+.team-analysis-type-cell .type-chip{width:58px!important;min-width:58px!important;height:23px!important;font-size:9px!important;padding:1px!important}
 @media(max-width:520px){
  .team-slots{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
  .team-slot{border-radius:18px;padding:7px 4px}
@@ -414,9 +414,9 @@ button{
  .team-slot-name{font-size:14px!important}
  .team-slot-types .type-chip{min-width:0;flex:1;padding:5px 3px;font-size:10px}
  .team-slot-detail,.team-slot-nature{font-size:11px}
- .team-analysis-table th:first-child,.team-analysis-table td:first-child{width:62px}
+ .team-analysis-table th:first-child,.team-analysis-table td:first-child{width:52px}
  .team-analysis-table th:nth-last-child(-n+2),.team-analysis-table td:nth-last-child(-n+2){width:24px}
- .team-analysis-type-cell .type-chip{width:58px!important;min-width:58px!important;font-size:8px!important}
+ .team-analysis-type-cell .type-chip{width:48px!important;min-width:48px!important;font-size:8px!important}
  .team-analysis-table th,.team-analysis-table td{padding:3px 0!important;font-size:8px!important}
  .team-analysis-pokemon-head{height:34px!important}
  .team-analysis-pokemon-head img{height:32px!important}
@@ -873,7 +873,7 @@ function renderTeamAnalysis(){
     }
     header.appendChild(th);
   });
-  ["Debilidades del equipo","Resistencias del equipo"].forEach(label=>{
+  ["Deb.","Res."].forEach(label=>{
     const th=document.createElement("th");th.textContent=label;header.appendChild(th);
   });
   thead.appendChild(header);
