@@ -510,7 +510,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/beedrill.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "beedrill"
   },
   {
     "number": 2,
@@ -1180,7 +1182,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/arbok.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/arbok.png",
+    "spriteSource": "manifest",
+    "spriteKey": "arbok"
   },
   {
     "number": 3,
@@ -1733,7 +1737,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/arcanine.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/arcanine.png",
+    "spriteSource": "manifest",
+    "spriteKey": "arcanine"
   },
   {
     "number": 4,
@@ -2350,7 +2356,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/ariados.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/ariados.png",
+    "spriteSource": "manifest",
+    "spriteKey": "ariados"
   },
   {
     "number": 5,
@@ -3087,7 +3095,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/sceptile.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/sceptile.png",
+    "spriteSource": "manifest",
+    "spriteKey": "sceptile"
   },
   {
     "number": 6,
@@ -3644,7 +3654,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/leafeon.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/leafeon.png",
+    "spriteSource": "manifest",
+    "spriteKey": "leafeon"
   },
   {
     "number": 7,
@@ -4156,7 +4168,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/serperior.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/serperior.png",
+    "spriteSource": "manifest",
+    "spriteKey": "serperior"
   },
   {
     "number": 8,
@@ -4786,7 +4800,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/decidueye.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/decidueye.png",
+    "spriteSource": "manifest",
+    "spriteKey": "decidueye"
   },
   {
     "number": 9,
@@ -5424,7 +5440,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/rillaboom.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "rillaboom"
   },
   {
     "number": 10,
@@ -5924,7 +5942,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/appletun.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/appletun.png",
+    "spriteSource": "manifest",
+    "spriteKey": "appletun"
   },
   {
     "number": 11,
@@ -6622,7 +6642,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/trevenant.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/trevenant.png",
+    "spriteSource": "manifest",
+    "spriteKey": "trevenant"
   },
   {
     "number": 12,
@@ -7252,7 +7274,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/meowscarada.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/meowscarada.png",
+    "spriteSource": "manifest",
+    "spriteKey": "meowscarada"
   },
   {
     "number": 13,
@@ -7684,7 +7708,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/arboliva.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/arboliva.png",
+    "spriteSource": "manifest",
+    "spriteKey": "arboliva"
   },
   {
     "number": 14,
@@ -8184,7 +8210,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/hydrapple.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/hydrapple.png",
+    "spriteSource": "manifest",
+    "spriteKey": "hydrapple"
   },
   {
     "number": 15,
@@ -8710,7 +8738,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/tsareena.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/tsareena.png",
+    "spriteSource": "manifest",
+    "spriteKey": "tsareena"
   },
   {
     "number": 16,
@@ -9138,7 +9168,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/vivillon.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "vivillon"
   },
   {
     "number": 17,
@@ -9656,7 +9688,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/scolipede.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/scolipede.png",
+    "spriteSource": "manifest",
+    "spriteKey": "scolipede"
   },
   {
     "number": 18,
@@ -10375,7 +10409,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/seviper.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "seviper"
   },
   {
     "number": 19,
@@ -10932,7 +10968,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/kecleon.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "kecleon"
   },
   {
     "number": 20,
@@ -11462,7 +11500,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/sylveon.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "sylveon"
   },
   {
     "number": 21,
@@ -12289,7 +12329,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/rotom-heat.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/rotom-heat.png",
+    "spriteSource": "manifest",
+    "spriteKey": "rotom-heat"
   },
   {
     "number": 23,
@@ -12707,7 +12749,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/rotom-wash.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "rotom-wash"
   },
   {
     "number": 24,
@@ -13125,7 +13169,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/rotom-frost.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/rotom-frost.png",
+    "spriteSource": "manifest",
+    "spriteKey": "rotom-frost"
   },
   {
     "number": 25,
@@ -13543,7 +13589,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/rotom-fan.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/rotom-fan.png",
+    "spriteSource": "manifest",
+    "spriteKey": "rotom-fan"
   },
   {
     "number": 26,
@@ -13961,7 +14009,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/rotom-mow.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/rotom-mow.png",
+    "spriteSource": "manifest",
+    "spriteKey": "rotom-mow"
   },
   {
     "number": 27,
@@ -14577,7 +14627,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/morpeko.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/morpeko.png",
+    "spriteSource": "manifest",
+    "spriteKey": "morpeko"
   },
   {
     "number": 28,
@@ -15166,7 +15218,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/liepard.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/liepard.png",
+    "spriteSource": "manifest",
+    "spriteKey": "liepard"
   },
   {
     "number": 29,
@@ -15602,7 +15656,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/mabosstiff.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/mabosstiff.png",
+    "spriteSource": "manifest",
+    "spriteKey": "mabosstiff"
   },
   {
     "number": 30,
@@ -16101,7 +16157,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/thievul.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/thievul.png",
+    "spriteSource": "manifest",
+    "spriteKey": "thievul"
   },
   {
     "number": 31,
@@ -16491,7 +16549,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/furfrou.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/furfrou.png",
+    "spriteSource": "manifest",
+    "spriteKey": "furfrou"
   },
   {
     "number": 32,
@@ -17197,7 +17257,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/863.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/863.png",
+    "spriteSource": "manifest",
+    "spriteKey": "perrserker"
   },
   {
     "number": 33,
@@ -17913,7 +17975,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/annihilape.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "annihilape"
   },
   {
     "number": 34,
@@ -18574,7 +18638,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/audino.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/audino.png",
+    "spriteSource": "manifest",
+    "spriteKey": "audino"
   },
   {
     "number": 35,
@@ -19258,7 +19324,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/delphox.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "delphox"
   },
   {
     "number": 36,
@@ -19708,7 +19776,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/emolga.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/emolga.png",
+    "spriteSource": "manifest",
+    "spriteKey": "emolga"
   },
   {
     "number": 37,
@@ -20346,7 +20416,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/espeon.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/espeon.png",
+    "spriteSource": "manifest",
+    "spriteKey": "espeon"
   },
   {
     "number": 38,
@@ -20894,7 +20966,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/flareon.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "flareon"
   },
   {
     "number": 39,
@@ -21511,7 +21585,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/861.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/861.png",
+    "spriteSource": "manifest",
+    "spriteKey": "grimmsnarl"
   },
   {
     "number": 40,
@@ -22244,7 +22320,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/hydreigon.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "hydreigon"
   },
   {
     "number": 41,
@@ -22810,7 +22888,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/jolteon.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/jolteon.png",
+    "spriteSource": "manifest",
+    "spriteKey": "jolteon"
   },
   {
     "number": 42,
@@ -23242,7 +23322,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/klefki.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/klefki.png",
+    "spriteSource": "manifest",
+    "spriteKey": "klefki"
   },
   {
     "number": 43,
@@ -23966,7 +24048,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/lopunny.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/lopunny.png",
+    "spriteSource": "manifest",
+    "spriteKey": "lopunny"
   },
   {
     "number": 44,
@@ -24456,7 +24540,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/maushold.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "maushold"
   },
   {
     "number": 45,
@@ -25027,7 +25113,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/meowstic.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "meowstic"
   },
   {
     "number": 46,
@@ -25761,7 +25849,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/122.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/122.png",
+    "spriteSource": "manifest",
+    "spriteKey": "mrmime"
   },
   {
     "number": 47,
@@ -26378,7 +26468,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/oranguru.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/oranguru.png",
+    "spriteSource": "manifest",
+    "spriteKey": "oranguru"
   },
   {
     "number": 48,
@@ -27148,7 +27240,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/pangoro.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/pangoro.png",
+    "spriteSource": "manifest",
+    "spriteKey": "pangoro"
   },
   {
     "number": 49,
@@ -27782,7 +27876,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/persian.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/persian.png",
+    "spriteSource": "manifest",
+    "spriteKey": "persian"
   },
   {
     "number": 50,
@@ -28102,7 +28198,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/pidgeot.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "pidgeot"
   },
   {
     "number": 51,
@@ -28728,7 +28826,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/scizor.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/scizor.png",
+    "spriteSource": "manifest",
+    "spriteKey": "scizor"
   },
   {
     "number": 52,
@@ -29213,7 +29313,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/simisage.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/simisage.png",
+    "spriteSource": "manifest",
+    "spriteKey": "simisage"
   },
   {
     "number": 53,
@@ -30000,7 +30102,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/snorlax.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/snorlax.png",
+    "spriteSource": "manifest",
+    "spriteKey": "snorlax"
   },
   {
     "number": 54,
@@ -30518,7 +30622,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/toucannon.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/toucannon.png",
+    "spriteSource": "manifest",
+    "spriteKey": "toucannon"
   },
   {
     "number": 55,
@@ -31171,7 +31277,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/toxtricity.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/toxtricity.png",
+    "spriteSource": "manifest",
+    "spriteKey": "toxtricity"
   },
   {
     "number": 56,
@@ -31809,7 +31917,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/umbreon.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/umbreon.png",
+    "spriteSource": "manifest",
+    "spriteKey": "umbreon"
   },
   {
     "number": 57,
@@ -32372,7 +32482,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/aerodactyl.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "aerodactyl"
   },
   {
     "number": 58,
@@ -32907,7 +33019,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/virizion.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "virizion"
   },
   {
     "number": 59,
@@ -33474,7 +33588,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/quaquaval.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/quaquaval.png",
+    "spriteSource": "manifest",
+    "spriteKey": "quaquaval"
   },
   {
     "number": 60,
@@ -33969,7 +34085,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/araquanid.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/araquanid.png",
+    "spriteSource": "manifest",
+    "spriteKey": "araquanid"
   },
   {
     "number": 61,
@@ -34661,7 +34779,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/blastoise.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "blastoise"
   },
   {
     "number": 62,
@@ -35404,7 +35524,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/slowbro.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/slowbro.png",
+    "spriteSource": "manifest",
+    "spriteKey": "slowbro"
   },
   {
     "number": 63,
@@ -36872,7 +36994,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/starmie.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/starmie.png",
+    "spriteSource": "manifest",
+    "spriteKey": "starmie"
   },
   {
     "number": 65,
@@ -37511,7 +37635,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/gyarados.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/gyarados.png",
+    "spriteSource": "manifest",
+    "spriteKey": "gyarados"
   },
   {
     "number": 66,
@@ -38077,7 +38203,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/vaporeon.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/vaporeon.png",
+    "spriteSource": "manifest",
+    "spriteKey": "vaporeon"
   },
   {
     "number": 67,
@@ -38860,7 +38988,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/dragonite.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "dragonite"
   },
   {
     "number": 68,
@@ -39642,7 +39772,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/feraligatr.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/feraligatr.png",
+    "spriteSource": "manifest",
+    "spriteKey": "feraligatr"
   },
   {
     "number": 69,
@@ -40277,7 +40409,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/azumarill.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/azumarill.png",
+    "spriteSource": "manifest",
+    "spriteKey": "azumarill"
   },
   {
     "number": 70,
@@ -40894,7 +41028,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/qwilfish.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/qwilfish.png",
+    "spriteSource": "manifest",
+    "spriteKey": "qwilfish"
   },
   {
     "number": 71,
@@ -41412,7 +41548,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/pelipper.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "pelipper"
   },
   {
     "number": 72,
@@ -41970,7 +42108,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/sharpedo.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/sharpedo.png",
+    "spriteSource": "manifest",
+    "spriteKey": "sharpedo"
   },
   {
     "number": 73,
@@ -42559,7 +42699,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/milotic.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "milotic"
   },
   {
     "number": 74,
@@ -43261,7 +43403,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/empoleon.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/empoleon.png",
+    "spriteSource": "manifest",
+    "spriteKey": "empoleon"
   },
   {
     "number": 75,
@@ -43950,7 +44094,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/barbaracle.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/barbaracle.png",
+    "spriteSource": "manifest",
+    "spriteKey": "barbaracle"
   },
   {
     "number": 76,
@@ -44459,7 +44605,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/dragalge.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/dragalge.png",
+    "spriteSource": "manifest",
+    "spriteKey": "dragalge"
   },
   {
     "number": 77,
@@ -44957,7 +45105,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/clawitzer.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/clawitzer.png",
+    "spriteSource": "manifest",
+    "spriteKey": "clawitzer"
   },
   {
     "number": 78,
@@ -45560,7 +45710,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/primarina.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "primarina"
   },
   {
     "number": 79,
@@ -46194,7 +46346,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/golisopod.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "golisopod"
   },
   {
     "number": 80,
@@ -46670,7 +46824,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/853.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/853.png",
+    "spriteSource": "manifest",
+    "spriteKey": "grapploct"
   },
   {
     "number": 81,
@@ -47137,7 +47293,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/871.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/871.png",
+    "spriteSource": "manifest",
+    "spriteKey": "pincurchin"
   },
   {
     "number": 82,
@@ -47619,7 +47777,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/basculegion.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "basculegion"
   },
   {
     "number": 83,
@@ -48200,7 +48360,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/904.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/904.png",
+    "spriteSource": "manifest",
+    "spriteKey": "overqwil"
   },
   {
     "number": 84,
@@ -48752,7 +48914,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/palafin.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/palafin.png",
+    "spriteSource": "manifest",
+    "spriteKey": "palafin"
   },
   {
     "number": 85,
@@ -49076,7 +49240,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/tatsugiri.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/tatsugiri.png",
+    "spriteSource": "manifest",
+    "spriteKey": "tatsugiri"
   },
   {
     "number": 86,
@@ -49576,7 +49742,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/toxapex.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "toxapex"
   },
   {
     "number": 87,
@@ -50169,7 +50337,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/inteleon.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/inteleon.png",
+    "spriteSource": "manifest",
+    "spriteKey": "inteleon"
   },
   {
     "number": 88,
@@ -50786,7 +50956,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/greninja.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/greninja.png",
+    "spriteSource": "manifest",
+    "spriteKey": "greninja"
   },
   {
     "number": 89,
@@ -51277,7 +51449,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/dedenne.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/dedenne.png",
+    "spriteSource": "manifest",
+    "spriteKey": "dedenne"
   },
   {
     "number": 90,
@@ -51885,7 +52059,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/heliolisk.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/heliolisk.png",
+    "spriteSource": "manifest",
+    "spriteKey": "heliolisk"
   },
   {
     "number": 91,
@@ -52547,7 +52723,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/malamar.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/malamar.png",
+    "spriteSource": "manifest",
+    "spriteKey": "malamar"
   },
   {
     "number": 92,
@@ -53140,7 +53318,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/samurott.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "samurott"
   },
   {
     "number": 93,
@@ -53643,7 +53823,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/simipour.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/simipour.png",
+    "spriteSource": "manifest",
+    "spriteKey": "simipour"
   },
   {
     "number": 94,
@@ -54080,7 +54262,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/flapple.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/flapple.png",
+    "spriteSource": "manifest",
+    "spriteKey": "flapple"
   },
   {
     "number": 95,
@@ -54561,7 +54745,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/avalugg.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/avalugg.png",
+    "spriteSource": "manifest",
+    "spriteKey": "avalugg"
   },
   {
     "number": 96,
@@ -55285,7 +55471,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/beartic.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/beartic.png",
+    "spriteSource": "manifest",
+    "spriteKey": "beartic"
   },
   {
     "number": 97,
@@ -55729,7 +55917,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/cryogonal.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "cryogonal"
   },
   {
     "number": 98,
@@ -56232,7 +56422,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/regice.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "regice"
   },
   {
     "number": 99,
@@ -56992,7 +57184,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/latias.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "latias"
   },
   {
     "number": 100,
@@ -57743,7 +57937,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/latios.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "latios"
   },
   {
     "number": 101,
@@ -58243,7 +58439,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/roserade.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/roserade.png",
+    "spriteSource": "manifest",
+    "spriteKey": "roserade"
   },
   {
     "number": 102,
@@ -59493,7 +59691,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/tauros.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/tauros.png",
+    "spriteSource": "manifest",
+    "spriteKey": "tauros"
   },
   {
     "number": 104,
@@ -60226,7 +60426,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/flygon.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "flygon"
   },
   {
     "number": 105,
@@ -60793,7 +60995,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/garchomp.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "garchomp"
   },
   {
     "number": 106,
@@ -61287,7 +61491,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/hippowdon.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/hippowdon.png",
+    "spriteSource": "manifest",
+    "spriteKey": "hippowdon"
   },
   {
     "number": 107,
@@ -62075,7 +62281,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/krookodile.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/krookodile.png",
+    "spriteSource": "manifest",
+    "spriteKey": "krookodile"
   },
   {
     "number": 108,
@@ -62602,7 +62810,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/excadrill.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "excadrill"
   },
   {
     "number": 109,
@@ -63047,7 +63257,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/mudsdale.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/mudsdale.png",
+    "spriteSource": "manifest",
+    "spriteKey": "mudsdale"
   },
   {
     "number": 110,
@@ -63519,7 +63731,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/sandaconda.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/sandaconda.png",
+    "spriteSource": "manifest",
+    "spriteKey": "sandaconda"
   },
   {
     "number": 111,
@@ -64001,7 +64215,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/pyroar.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "pyroar"
   },
   {
     "number": 112,
@@ -64483,7 +64699,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/flamigo.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "flamigo"
   },
   {
     "number": 113,
@@ -65127,7 +65345,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/camerupt.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/camerupt.png",
+    "spriteSource": "manifest",
+    "spriteKey": "camerupt"
   },
   {
     "number": 114,
@@ -65690,7 +65910,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/diggersby.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/diggersby.png",
+    "spriteSource": "manifest",
+    "spriteKey": "diggersby"
   },
   {
     "number": 115,
@@ -66216,7 +66438,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/garganacl.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/garganacl.png",
+    "spriteSource": "manifest",
+    "spriteKey": "garganacl"
   },
   {
     "number": 116,
@@ -66932,7 +67156,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/gliscor.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/gliscor.png",
+    "spriteSource": "manifest",
+    "spriteKey": "gliscor"
   },
   {
     "number": 117,
@@ -67792,7 +68018,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/rhyperior.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/rhyperior.png",
+    "spriteSource": "manifest",
+    "spriteKey": "rhyperior"
   },
   {
     "number": 118,
@@ -68400,7 +68628,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/mamoswine.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/mamoswine.png",
+    "spriteSource": "manifest",
+    "spriteKey": "mamoswine"
   },
   {
     "number": 119,
@@ -69179,7 +69409,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/scrafty.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/scrafty.png",
+    "spriteSource": "manifest",
+    "spriteKey": "scrafty"
   },
   {
     "number": 120,
@@ -69822,7 +70054,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/kangaskhan.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "kangaskhan"
   },
   {
     "number": 121,
@@ -70456,7 +70690,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/machamp.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/machamp.png",
+    "spriteSource": "manifest",
+    "spriteKey": "machamp"
   },
   {
     "number": 122,
@@ -71045,7 +71281,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/conkeldurr.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/conkeldurr.png",
+    "spriteSource": "manifest",
+    "spriteKey": "conkeldurr"
   },
   {
     "number": 123,
@@ -71792,7 +72030,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/emboar.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/emboar.png",
+    "spriteSource": "manifest",
+    "spriteKey": "emboar"
   },
   {
     "number": 124,
@@ -72620,7 +72860,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/infernape.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/infernape.png",
+    "spriteSource": "manifest",
+    "spriteKey": "infernape"
   },
   {
     "number": 125,
@@ -73231,7 +73473,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/cinderace.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/cinderace.png",
+    "spriteSource": "manifest",
+    "spriteKey": "cinderace"
   },
   {
     "number": 126,
@@ -73978,7 +74222,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/blaziken.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/blaziken.png",
+    "spriteSource": "manifest",
+    "spriteKey": "blaziken"
   },
   {
     "number": 127,
@@ -74531,7 +74777,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/torkoal.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "torkoal"
   },
   {
     "number": 128,
@@ -75093,7 +75341,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/lycanroc.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "lycanroc"
   },
   {
     "number": 129,
@@ -75737,7 +75987,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/houndoom.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/houndoom.png",
+    "spriteSource": "manifest",
+    "spriteKey": "houndoom"
   },
   {
     "number": 130,
@@ -76240,7 +76492,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/houndstone.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/houndstone.png",
+    "spriteSource": "manifest",
+    "spriteKey": "houndstone"
   },
   {
     "number": 131,
@@ -76635,7 +76889,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/orthworm.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/orthworm.png",
+    "spriteSource": "manifest",
+    "spriteKey": "orthworm"
   },
   {
     "number": 132,
@@ -77129,7 +77385,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/870.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/870.png",
+    "spriteSource": "manifest",
+    "spriteKey": "falinks"
   },
   {
     "number": 133,
@@ -77758,7 +78016,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/passimian.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/passimian.png",
+    "spriteSource": "manifest",
+    "spriteKey": "passimian"
   },
   {
     "number": 134,
@@ -78375,7 +78635,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/pawmot.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "pawmot"
   },
   {
     "number": 135,
@@ -78892,7 +79154,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/luxray.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/luxray.png",
+    "spriteSource": "manifest",
+    "spriteKey": "luxray"
   },
   {
     "number": 136,
@@ -79373,7 +79637,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/manectric.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/manectric.png",
+    "spriteSource": "manifest",
+    "spriteKey": "manectric"
   },
   {
     "number": 137,
@@ -80002,7 +80268,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/raichu.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "raichu"
   },
   {
     "number": 138,
@@ -81274,7 +81542,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/pikachu.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/pikachu.png",
+    "spriteSource": "manifest",
+    "spriteKey": "pikachu"
   },
   {
     "number": 140,
@@ -81827,7 +82097,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/espathra.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "espathra"
   },
   {
     "number": 141,
@@ -82318,7 +82590,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/farfetchd.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/farfetchd.png",
+    "spriteSource": "manifest",
+    "spriteKey": "farfetchd"
   },
   {
     "number": 142,
@@ -82989,7 +83263,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/farigiraf.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "farigiraf"
   },
   {
     "number": 143,
@@ -83506,7 +83782,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/garbodor.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/garbodor.png",
+    "spriteSource": "manifest",
+    "spriteKey": "garbodor"
   },
   {
     "number": 144,
@@ -84213,7 +84491,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/hawlucha.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/hawlucha.png",
+    "spriteSource": "manifest",
+    "spriteKey": "hawlucha"
   },
   {
     "number": 145,
@@ -84879,7 +85159,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/salazzle.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/salazzle.png",
+    "spriteSource": "manifest",
+    "spriteKey": "salazzle"
   },
   {
     "number": 146,
@@ -85409,7 +85691,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/simisear.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/simisear.png",
+    "spriteSource": "manifest",
+    "spriteKey": "simisear"
   },
   {
     "number": 147,
@@ -85837,7 +86121,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/squawkabilly.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/squawkabilly.png",
+    "spriteSource": "manifest",
+    "spriteKey": "squawkabilly"
   },
   {
     "number": 148,
@@ -86260,7 +86546,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/staraptor.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "staraptor"
   },
   {
     "number": 149,
@@ -87240,7 +87528,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/watchog.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/watchog.png",
+    "spriteSource": "manifest",
+    "spriteKey": "watchog"
   },
   {
     "number": 151,
@@ -87713,7 +88003,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/scovillain.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/scovillain.png",
+    "spriteSource": "manifest",
+    "spriteKey": "scovillain"
   },
   {
     "number": 152,
@@ -88064,7 +88356,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/sinistcha.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "sinistcha"
   },
   {
     "number": 153,
@@ -88589,7 +88883,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/regigigas.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "regigigas"
   },
   {
     "number": 154,
@@ -89006,7 +89302,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/894.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/894.png",
+    "spriteSource": "manifest",
+    "spriteKey": "regieleki"
   },
   {
     "number": 155,
@@ -89369,7 +89667,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/895.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/895.png",
+    "spriteSource": "manifest",
+    "spriteKey": "regidrago"
   },
   {
     "number": 156,
@@ -89918,7 +90218,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/volcarona.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "volcarona"
   },
   {
     "number": 157,
@@ -90484,7 +90786,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/regirock.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "regirock"
   },
   {
     "number": 158,
@@ -91213,7 +91517,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/incineroar.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "incineroar"
   },
   {
     "number": 159,
@@ -91797,7 +92103,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/meganium.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "meganium"
   },
   {
     "number": 160,
@@ -92288,7 +92596,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/whimsicott.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "whimsicott"
   },
   {
     "number": 161,
@@ -92981,7 +93291,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/charizard.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "charizard"
   },
   {
     "number": 162,
@@ -93769,7 +94081,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/aggron.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/aggron.png",
+    "spriteSource": "manifest",
+    "spriteKey": "aggron"
   },
   {
     "number": 163,
@@ -94309,7 +94623,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/aurorus.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/aurorus.png",
+    "spriteSource": "manifest",
+    "spriteKey": "aurorus"
   },
   {
     "number": 164,
@@ -95286,7 +95602,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/baxcalibur.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "baxcalibur"
   },
   {
     "number": 166,
@@ -95934,7 +96252,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/bastiodon.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/bastiodon.png",
+    "spriteSource": "manifest",
+    "spriteKey": "bastiodon"
   },
   {
     "number": 167,
@@ -96542,7 +96862,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/crabominable.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/crabominable.png",
+    "spriteSource": "manifest",
+    "spriteKey": "crabominable"
   },
   {
     "number": 168,
@@ -97150,7 +97472,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/dragapult.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "dragapult"
   },
   {
     "number": 169,
@@ -97785,7 +98109,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/drampa.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/drampa.png",
+    "spriteSource": "manifest",
+    "spriteKey": "drampa"
   },
   {
     "number": 170,
@@ -98528,7 +98854,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/golurk.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/golurk.png",
+    "spriteSource": "manifest",
+    "spriteKey": "golurk"
   },
   {
     "number": 171,
@@ -99086,7 +99414,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/heatran.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/heatran.png",
+    "spriteSource": "manifest",
+    "spriteKey": "heatran"
   },
   {
     "number": 172,
@@ -99829,7 +100159,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/kommoo.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "kommoo"
   },
   {
     "number": 173,
@@ -100477,7 +100809,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/metagross.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "metagross"
   },
   {
     "number": 174,
@@ -101094,7 +101428,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/noivern.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/noivern.png",
+    "spriteSource": "manifest",
+    "spriteKey": "noivern"
   },
   {
     "number": 175,
@@ -101795,7 +102131,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/rampardos.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/rampardos.png",
+    "spriteSource": "manifest",
+    "spriteKey": "rampardos"
   },
   {
     "number": 176,
@@ -102389,7 +102727,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/salamence.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "salamence"
   },
   {
     "number": 177,
@@ -102898,7 +103238,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/skarmory.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/skarmory.png",
+    "spriteSource": "manifest",
+    "spriteKey": "skarmory"
   },
   {
     "number": 178,
@@ -103533,7 +103875,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/steelix.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/steelix.png",
+    "spriteSource": "manifest",
+    "spriteKey": "steelix"
   },
   {
     "number": 179,
@@ -104019,7 +104363,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/talonflame.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "talonflame"
   },
   {
     "number": 180,
@@ -104527,7 +104873,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/terrakion.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "terrakion"
   },
   {
     "number": 181,
@@ -105139,7 +105487,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/tyrantrum.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/tyrantrum.png",
+    "spriteSource": "manifest",
+    "spriteKey": "tyrantrum"
   },
   {
     "number": 182,
@@ -105696,7 +106046,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/registeel.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "registeel"
   },
   {
     "number": 183,
@@ -106231,7 +106583,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/cobalion.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "cobalion"
   },
   {
     "number": 184,
@@ -106722,7 +107076,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/archaludon.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "archaludon"
   },
   {
     "number": 185,
@@ -107172,7 +107528,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/glimmora.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "glimmora"
   },
   {
     "number": 186,
@@ -107698,7 +108056,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/glalie.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/glalie.png",
+    "spriteSource": "manifest",
+    "spriteKey": "glalie"
   },
   {
     "number": 187,
@@ -108346,7 +108706,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/froslass.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/froslass.png",
+    "spriteSource": "manifest",
+    "spriteKey": "froslass"
   },
   {
     "number": 188,
@@ -108903,7 +109265,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/glaceon.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/glaceon.png",
+    "spriteSource": "manifest",
+    "spriteKey": "glaceon"
   },
   {
     "number": 189,
@@ -109596,7 +109960,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/weavile.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/weavile.png",
+    "spriteSource": "manifest",
+    "spriteKey": "weavile"
   },
   {
     "number": 190,
@@ -110195,7 +110561,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/sneasler.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "sneasler"
   },
   {
     "number": 191,
@@ -110983,7 +111351,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/lucario.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "lucario"
   },
   {
     "number": 192,
@@ -111604,7 +111974,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/abomasnow.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/abomasnow.png",
+    "spriteSource": "manifest",
+    "spriteKey": "abomasnow"
   },
   {
     "number": 193,
@@ -112292,7 +112664,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/absol.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/absol.png",
+    "spriteSource": "manifest",
+    "spriteKey": "absol"
   },
   {
     "number": 194,
@@ -112737,7 +113111,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/aegislash.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "aegislash"
   },
   {
     "number": 195,
@@ -113358,7 +113734,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/altaria.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/altaria.png",
+    "spriteSource": "manifest",
+    "spriteKey": "altaria"
   },
   {
     "number": 196,
@@ -113996,7 +114374,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/ampharos.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/ampharos.png",
+    "spriteSource": "manifest",
+    "spriteKey": "ampharos"
   },
   {
     "number": 197,
@@ -114527,7 +114907,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/armarouge.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "armarouge"
   },
   {
     "number": 198,
@@ -115058,7 +115440,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/ceruledge.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "ceruledge"
   },
   {
     "number": 199,
@@ -115585,7 +115969,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/chandelure.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/chandelure.png",
+    "spriteSource": "manifest",
+    "spriteKey": "chandelure"
   },
   {
     "number": 200,
@@ -116121,7 +116507,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/corviknight.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "corviknight"
   },
   {
     "number": 201,
@@ -116801,7 +117189,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/mawile.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/mawile.png",
+    "spriteSource": "manifest",
+    "spriteKey": "mawile"
   },
   {
     "number": 202,
@@ -117530,7 +117920,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/medicham.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/medicham.png",
+    "spriteSource": "manifest",
+    "spriteKey": "medicham"
   },
   {
     "number": 203,
@@ -118408,7 +118800,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/866.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/866.png",
+    "spriteSource": "manifest",
+    "spriteKey": "mrrime"
   },
   {
     "number": 204,
@@ -119241,7 +119635,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/sableye.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "sableye"
   },
   {
     "number": 205,
@@ -119843,7 +120239,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/typhlosion.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/typhlosion.png",
+    "spriteSource": "manifest",
+    "spriteKey": "typhlosion"
   },
   {
     "number": 206,
@@ -120252,7 +120650,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/vanilluxe.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/vanilluxe.png",
+    "spriteSource": "manifest",
+    "spriteKey": "vanilluxe"
   },
   {
     "number": 207,
@@ -120773,7 +121173,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/gogoat.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/gogoat.png",
+    "spriteSource": "manifest",
+    "spriteKey": "gogoat"
   },
   {
     "number": 208,
@@ -121637,7 +122039,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/tyranitar.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "tyranitar"
   },
   {
     "number": 209,
@@ -122456,7 +122860,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/chesnaught.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/chesnaught.png",
+    "spriteSource": "manifest",
+    "spriteKey": "chesnaught"
   },
   {
     "number": 210,
@@ -123451,7 +123857,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/gallade.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "gallade"
   },
   {
     "number": 211,
@@ -124108,7 +124516,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/forretress.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/forretress.png",
+    "spriteSource": "manifest",
+    "spriteKey": "forretress"
   },
   {
     "number": 212,
@@ -124584,7 +124994,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/865.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/865.png",
+    "spriteSource": "manifest",
+    "spriteKey": "sirfetchd"
   },
   {
     "number": 213,
@@ -125938,7 +126350,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/zangoose.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "zangoose"
   },
   {
     "number": 215,
@@ -126492,7 +126906,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/kleavor.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "kleavor"
   },
   {
     "number": 216,
@@ -127757,7 +128173,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/heracross.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "heracross"
   },
   {
     "number": 218,
@@ -128283,7 +128701,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/pinsir.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "pinsir"
   },
   {
     "number": 219,
@@ -128943,7 +129363,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/zoroark.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/zoroark.png",
+    "spriteSource": "manifest",
+    "spriteKey": "zoroark"
   },
   {
     "number": 220,
@@ -130221,7 +130643,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/wyrdeer.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/wyrdeer.png",
+    "spriteSource": "manifest",
+    "spriteKey": "wyrdeer"
   },
   {
     "number": 222,
@@ -131080,7 +131504,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/clefable.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/clefable.png",
+    "spriteSource": "manifest",
+    "spriteKey": "clefable"
   },
   {
     "number": 223,
@@ -132003,7 +132429,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/wigglytuff.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/wigglytuff.png",
+    "spriteSource": "manifest",
+    "spriteKey": "wigglytuff"
   },
   {
     "number": 224,
@@ -132641,7 +133069,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/ninetales.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/ninetales.png",
+    "spriteSource": "manifest",
+    "spriteKey": "ninetales"
   },
   {
     "number": 225,
@@ -133775,7 +134205,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/vileplume.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/vileplume.png",
+    "spriteSource": "manifest",
+    "spriteKey": "vileplume"
   },
   {
     "number": 227,
@@ -134342,7 +134774,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/victreebel.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/victreebel.png",
+    "spriteSource": "manifest",
+    "spriteKey": "victreebel"
   },
   {
     "number": 228,
@@ -134922,7 +135356,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/alakazam.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/alakazam.png",
+    "spriteSource": "manifest",
+    "spriteKey": "alakazam"
   },
   {
     "number": 229,
@@ -135728,7 +136164,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/slowking.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/slowking.png",
+    "spriteSource": "manifest",
+    "spriteKey": "slowking"
   },
   {
     "number": 230,
@@ -137168,7 +137606,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/politoed.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "politoed"
   },
   {
     "number": 232,
@@ -137897,7 +138337,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/swampert.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "swampert"
   },
   {
     "number": 233,
@@ -138581,7 +139023,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/torterra.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/torterra.png",
+    "spriteSource": "manifest",
+    "spriteKey": "torterra"
   },
   {
     "number": 234,
@@ -139215,7 +139659,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/reuniclus.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/reuniclus.png",
+    "spriteSource": "manifest",
+    "spriteKey": "reuniclus"
   },
   {
     "number": 235,
@@ -139705,7 +140151,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/musharna.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/musharna.png",
+    "spriteSource": "manifest",
+    "spriteKey": "musharna"
   },
   {
     "number": 236,
@@ -140492,7 +140940,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/grumpig.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "grumpig"
   },
   {
     "number": 237,
@@ -141107,7 +141557,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/chimecho.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "chimecho"
   },
   {
     "number": 238,
@@ -141623,7 +142075,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/cofagrigus.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/cofagrigus.png",
+    "spriteSource": "manifest",
+    "spriteKey": "cofagrigus"
   },
   {
     "number": 239,
@@ -142275,7 +142729,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/runerigus.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/runerigus.png",
+    "spriteSource": "manifest",
+    "spriteKey": "runerigus"
   },
   {
     "number": 240,
@@ -142797,7 +143253,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/spiritomb.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/spiritomb.png",
+    "spriteSource": "manifest",
+    "spriteKey": "spiritomb"
   },
   {
     "number": 241,
@@ -143246,7 +143704,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/polteageist.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/polteageist.png",
+    "spriteSource": "manifest",
+    "spriteKey": "polteageist"
   },
   {
     "number": 242,
@@ -143637,7 +144097,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/bellibolt.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/bellibolt.png",
+    "spriteSource": "manifest",
+    "spriteKey": "bellibolt"
   },
   {
     "number": 243,
@@ -144342,7 +144804,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/eelektross.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/eelektross.png",
+    "spriteSource": "manifest",
+    "spriteKey": "eelektross"
   },
   {
     "number": 244,
@@ -144705,7 +145169,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/castform.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/castform.png",
+    "spriteSource": "manifest",
+    "spriteKey": "castform"
   },
   {
     "number": 245,
@@ -144749,7 +145215,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/ditto.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/ditto.png",
+    "spriteSource": "manifest",
+    "spriteKey": "ditto"
   },
   {
     "number": 246,
@@ -145284,7 +145752,9 @@
         "description": ""
       }
     ],
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/474.png"
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/474.png",
+    "spriteSource": "manifest",
+    "spriteKey": "porygon-z"
   },
   {
     "number": 247,
@@ -145693,7 +146163,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/gholdengo.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "gholdengo"
   },
   {
     "number": 248,
@@ -146211,7 +146683,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/kingambit.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "kingambit"
   },
   {
     "number": 249,
@@ -146675,7 +147149,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/tinkaton.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/tinkaton.png",
+    "spriteSource": "manifest",
+    "spriteKey": "tinkaton"
   },
   {
     "number": 250,
@@ -147247,7 +147723,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/hatterene.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "hatterene"
   },
   {
     "number": 251,
@@ -147696,7 +148174,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/florges.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/florges.png",
+    "spriteSource": "manifest",
+    "spriteKey": "florges"
   },
   {
     "number": 252,
@@ -148163,7 +148643,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/aromatisse.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/aromatisse.png",
+    "spriteSource": "manifest",
+    "spriteKey": "aromatisse"
   },
   {
     "number": 253,
@@ -148576,7 +149058,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/slurpuff.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/slurpuff.png",
+    "spriteSource": "manifest",
+    "spriteKey": "slurpuff"
   },
   {
     "number": 254,
@@ -149052,7 +149536,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/alcremie.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/alcremie.png",
+    "spriteSource": "manifest",
+    "spriteKey": "alcremie"
   },
   {
     "number": 255,
@@ -149822,7 +150308,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/toxicroak.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/toxicroak.png",
+    "spriteSource": "manifest",
+    "spriteKey": "toxicroak"
   },
   {
     "number": 256,
@@ -150420,7 +150908,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/swalot.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/swalot.png",
+    "spriteSource": "manifest",
+    "spriteKey": "swalot"
   },
   {
     "number": 257,
@@ -150893,7 +151383,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/stunfisk.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/stunfisk.png",
+    "spriteSource": "manifest",
+    "spriteKey": "stunfisk"
   },
   {
     "number": 258,
@@ -152580,7 +153072,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/skeledirge.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/skeledirge.png",
+    "spriteSource": "manifest",
+    "spriteKey": "skeledirge"
   },
   {
     "number": 261,
@@ -153759,7 +154253,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/venusaur.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "venusaur"
   },
   {
     "number": 263,
@@ -154384,7 +154880,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/goodra.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/goodra.png",
+    "spriteSource": "manifest",
+    "spriteKey": "goodra"
   },
   {
     "number": 264,
@@ -155392,7 +155890,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/dondozo.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/dondozo.png",
+    "spriteSource": "manifest",
+    "spriteKey": "dondozo"
   },
   {
     "number": 266,
@@ -156293,7 +156793,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/indeedee-f.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "indeedee-f"
   },
   {
     "number": 268,
@@ -156936,7 +157438,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/banette.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/banette.png",
+    "spriteSource": "manifest",
+    "spriteKey": "banette"
   },
   {
     "number": 269,
@@ -157516,7 +158020,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/mimikyu.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/mimikyu.png",
+    "spriteSource": "manifest",
+    "spriteKey": "mimikyu"
   },
   {
     "number": 270,
@@ -158097,7 +158603,9 @@
         "description": ""
       }
     ],
-    "image": "https://play.pokemonshowdown.com/sprites/dex/gourgeist.png"
+    "image": "https://play.pokemonshowdown.com/sprites/dex/gourgeist.png",
+    "spriteSource": "manifest",
+    "spriteKey": "gourgeist"
   },
   {
     "number": 271,
@@ -158633,7 +159141,9 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/grafaiai.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "grafaiai"
   },
   {
     "number": 272,
@@ -159348,6 +159858,8 @@
         "description": ""
       }
     ],
-    "image": null
+    "image": "https://play.pokemonshowdown.com/sprites/dex/gengar.png",
+    "spriteSource": "showdown-fallback",
+    "spriteKey": "gengar"
   }
 ]
