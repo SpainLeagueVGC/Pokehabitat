@@ -534,8 +534,8 @@ function render(){
     const inHabitat=(p.habitats||[]).includes(activeHabitat);
     const matchesName=(p.name||"").toLowerCase().includes(search);
     const matchesType=!type||(p.types||[]).includes(type);
-    const matchesAbility=!ability||(p.abilities||[]).includes(ability);
-    const matchesMove=!move||(p.moves||[]).includes(move);
+    const matchesAbility=!ability||(p.abilities||[]).some(a=>(typeof a==="string"?a:a.name)===ability);
+    const matchesMove=!move||(p.moves||[]).some(a=>(typeof a==="string"?a:a.name)===move);
 
     return inHabitat&&matchesName&&matchesType&&matchesAbility&&matchesMove;
   });
