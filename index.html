@@ -421,6 +421,15 @@ button{
  .team-analysis-pokemon-head{height:34px!important}
  .team-analysis-pokemon-head img{height:32px!important}
 }
+
+/* Summary counters: same base colors as individual matchups */
+.matchup-team-weak{background:#f3c2b9!important;color:#842d24!important;font-weight:bold!important;outline:none!important;font-size:inherit!important}
+.matchup-team-resist{background:#c9e6c6!important;color:#245c32!important;font-weight:bold!important;outline:none!important;font-size:inherit!important}
+.matchup-team-weak-strong{background:#a92e25!important;color:#fff!important;font-weight:900!important;outline:2px solid #762019!important;outline-offset:-2px!important;font-size:15px!important}
+.matchup-team-resist-strong{background:#26733c!important;color:#fff!important;font-weight:900!important;outline:2px solid #174b28!important;outline-offset:-2px!important;font-size:15px!important}
+.team-slot-item{width:38px!important;height:38px!important;object-fit:contain!important}
+.nature-positive{color:#d34b4b;font-weight:800}
+.nature-negative{color:#16709c;font-weight:800}
 </style>
 </head>
 
@@ -773,11 +782,11 @@ function renderTeamSlots(){
   const box=document.getElementById("teamSlots");
   box.replaceChildren();
   const natureEffects={
-    lonely:["Atq","Def"],brave:["Atq","Vel"],adamant:["Atq","At.Esp"],naughty:["Atq","Def.Esp"],
-    bold:["Def","Atq"],relaxed:["Def","Vel"],impish:["Def","At.Esp"],lax:["Def","Def.Esp"],
-    timid:["Vel","Atq"],hasty:["Vel","Def"],jolly:["Vel","At.Esp"],naive:["Vel","Def.Esp"],
-    modest:["At.Esp","Atq"],mild:["At.Esp","Def"],quiet:["At.Esp","Vel"],rash:["At.Esp","Def.Esp"],
-    calm:["Def.Esp","Atq"],gentle:["Def.Esp","Def"],sassy:["Def.Esp","Vel"],careful:["Def.Esp","At.Esp"]
+    lonely:["Atk","Def"],brave:["Atk","Spe"],adamant:["Atk","SpA"],naughty:["Atk","SpD"],
+    bold:["Def","Atk"],relaxed:["Def","Spe"],impish:["Def","SpA"],lax:["Def","SpD"],
+    timid:["Spe","Atk"],hasty:["Spe","Def"],jolly:["Spe","SpA"],naive:["Spe","SpD"],
+    modest:["SpA","Atk"],mild:["SpA","Def"],quiet:["SpA","Spe"],rash:["SpA","SpD"],
+    calm:["SpD","Atk"],gentle:["SpD","Def"],sassy:["SpD","Spe"],careful:["SpD","SpA"]
   };
   teamSlots.forEach((p,i)=>{
     const card=document.createElement("div");
@@ -790,7 +799,7 @@ function renderTeamSlots(){
       const top=document.createElement("div");top.className="team-slot-top";
       const item=teamCatalog?.items?.find(x=>x.id===p.itemId);
       const itemImage=document.createElement("img");itemImage.className="team-slot-item";
-      if(item?.image){itemImage.src=item.image;itemImage.alt=item.name;itemImage.title=item.name}else itemImage.style.visibility="hidden";
+      if(item?.image){itemImage.src=item.image;itemImage.alt=item.name;itemImage.title=item.name;itemImage.onerror=()=>{itemImage.onerror=null;itemImage.src="https://play.pokemonshowdown.com/sprites/itemicons/"+item.id+".png"}}else itemImage.style.visibility="hidden";
       const sprite=document.createElement("img");sprite.className="team-slot-sprite";sprite.src=p.image||"";sprite.alt=p.name;sprite.onerror=()=>sprite.style.visibility="hidden";
       const remove=document.createElement("button");remove.className="team-slot-remove";remove.textContent="×";remove.setAttribute("aria-label","Quitar "+p.name);
       remove.onclick=()=>{teamSlots[i]=null;teamMemberConfig.innerHTML="";renderTeamSlots();saveTeamDraft()};
@@ -802,7 +811,7 @@ function renderTeamSlots(){
       ability.textContent=p.abilities?.find(x=>x.id===(p.abilityId||p.abilities[0]?.id))?.name||"Sin habilidad";
       const nature=document.createElement("div");nature.className="team-slot-nature";
       const natureId=p.natureId||"hardy",natureName=teamNatures.find(x=>x[0]===natureId)?.[1]||"Fuerte",effect=natureEffects[natureId];
-      nature.textContent=effect?natureName+" (+"+effect[0]+", -"+effect[1]+")":natureName;
+      if(effect){const positive=document.createElement("span");positive.className="nature-positive";positive.textContent="+"+effect[0];const negative=document.createElement("span");negative.className="nature-negative";negative.textContent=" -"+effect[1];nature.append(natureName+" (",positive,", ",negative,")")}else nature.textContent=natureName;
       const actions=document.createElement("div");actions.className="team-slot-actions";
       const config=document.createElement("button");config.textContent="Configurar";config.onclick=()=>editTeamMember(i);
       const change=document.createElement("button");change.textContent="Cambiar";change.onclick=()=>openTeamPicker(i);
@@ -905,7 +914,7 @@ function renderTeamAnalysis(){
     [[weaknesses,"matchup-team-weak"],[resistances,"matchup-team-resist"]].forEach(([count,kind])=>{
       const cell=document.createElement("td");
       cell.textContent=String(count);
-      cell.className=count>=3?kind:"matchup-team-count";
+      cell.className=kind+(count>=3?" "+(kind==="matchup-team-weak"?"matchup-team-weak-strong":"matchup-team-resist-strong"):"");
       row.appendChild(cell);
     });
     tbody.appendChild(row);
