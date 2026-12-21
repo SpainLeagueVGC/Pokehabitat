@@ -430,6 +430,16 @@ button{
 .team-slot-item{width:38px!important;height:38px!important;object-fit:contain!important}
 .nature-positive{color:#d34b4b;font-weight:800}
 .nature-negative{color:#16709c;font-weight:800}
+
+/* Summary zeroes stay neutral; summary columns match each Pokemon column */
+.matchup-team-zero{background:transparent!important;color:inherit!important;font-weight:400!important;outline:none!important;font-size:inherit!important}
+.team-analysis-table th:nth-child(n+2),.team-analysis-table td:nth-child(n+2){width:calc((100% - 52px)/8)!important;min-width:0!important}
+.team-analysis-table th:first-child,.team-analysis-table td:first-child{width:52px!important}
+@media(max-width:520px){
+ .team-analysis-table th:nth-child(n+2),.team-analysis-table td:nth-child(n+2){width:calc((100% - 52px)/8)!important}
+ .team-analysis-table th:first-child,.team-analysis-table td:first-child{width:52px!important}
+}
+.team-slot-top .team-slot-item{display:block!important;visibility:visible;opacity:1;flex-shrink:0}
 </style>
 </head>
 
@@ -789,6 +799,8 @@ function renderTeamSlots(){
     calm:["SpD","Atk"],gentle:["SpD","Def"],sassy:["SpD","Spe"],careful:["SpD","SpA"]
   };
   teamSlots.forEach((p,i)=>{
+    if(p?.abilities?.length===1&&!p.abilityId)p.abilityId=p.abilities[0].id;
+    if(p?.isMega&&p.abilities?.length===1&&!p.baseAbilityId)p.baseAbilityId=p.abilities[0].id;
     const card=document.createElement("div");
     card.className="team-slot"+(p?"":" team-slot-empty");
     if(!p){
@@ -799,7 +811,7 @@ function renderTeamSlots(){
       const top=document.createElement("div");top.className="team-slot-top";
       const item=teamCatalog?.items?.find(x=>x.id===p.itemId);
       const itemImage=document.createElement("img");itemImage.className="team-slot-item";
-      if(item?.image){itemImage.src=item.image;itemImage.alt=item.name;itemImage.title=item.name;itemImage.onerror=()=>{itemImage.onerror=null;itemImage.src="https://play.pokemonshowdown.com/sprites/itemicons/"+item.id+".png"}}else itemImage.style.visibility="hidden";
+      if(item){itemImage.alt=item.name;itemImage.title=item.name;itemImage.style.visibility="visible";itemImage.src="https://play.pokemonshowdown.com/sprites/itemicons/"+item.id+".png";itemImage.onerror=()=>{itemImage.onerror=null;const slug=(item.nameEn||item.name).toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");itemImage.src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/"+slug+".png";itemImage.onerror=()=>{itemImage.style.display="none"}}}else itemImage.style.display="none";
       const sprite=document.createElement("img");sprite.className="team-slot-sprite";sprite.src=p.image||"";sprite.alt=p.name;sprite.onerror=()=>sprite.style.visibility="hidden";
       const remove=document.createElement("button");remove.className="team-slot-remove";remove.textContent="×";remove.setAttribute("aria-label","Quitar "+p.name);
       remove.onclick=()=>{teamSlots[i]=null;teamMemberConfig.innerHTML="";renderTeamSlots();saveTeamDraft()};
@@ -914,7 +926,7 @@ function renderTeamAnalysis(){
     [[weaknesses,"matchup-team-weak"],[resistances,"matchup-team-resist"]].forEach(([count,kind])=>{
       const cell=document.createElement("td");
       cell.textContent=String(count);
-      cell.className=kind+(count>=3?" "+(kind==="matchup-team-weak"?"matchup-team-weak-strong":"matchup-team-resist-strong"):"");
+      cell.className=count===0?"matchup-team-zero":kind+(count>=3?" "+(kind==="matchup-team-weak"?"matchup-team-weak-strong":"matchup-team-resist-strong"):"");
       row.appendChild(cell);
     });
     tbody.appendChild(row);
