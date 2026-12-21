@@ -490,8 +490,8 @@ function goHome(){
 function options(){
   const habitatPokemon=pokemon.filter(p=>(p.habitats||[]).includes(activeHabitat));
   fillSelect("typeFilter",habitatPokemon.flatMap(p=>p.types||[]),"Todos los tipos");
-  fillSelect("abilityFilter",habitatPokemon.flatMap(p=>p.abilities||[]),"Todas las habilidades");
-  fillSelect("moveFilter",habitatPokemon.flatMap(p=>p.moves||[]),"Todos los movimientos");
+  fillSelect("abilityFilter",habitatPokemon.flatMap(p=>(p.abilities||[]).map(a=>typeof a==="string"?a:a.name)),"Todas las habilidades");
+  fillSelect("moveFilter",habitatPokemon.flatMap(p=>(p.moves||[]).map(a=>typeof a==="string"?a:a.name)),"Todos los movimientos");
 }
 
 function fillSelect(id,values,defaultText){
@@ -585,35 +585,18 @@ function closeModal(event){
 
 function showTab(tab){
   if(!selectedPokemon)return;
-
   const p=selectedPokemon;
   const content=document.getElementById("tabContent");
-
   if(tab==="datos"){
-    content.textContent=
-      "Número: "+(p.number||"—")+
-      "\nNombre: "+(p.name||"—")+
-      "\nForma: "+(p.form||"Normal")+
-      "\nTipos: "+(p.types||[]).join(", ");
+    const lines=["Número: "+(p.number||"—"),"Pokédex nacional: "+(p.nationalDex||"—"),"Nombre: "+(p.name||"—"),"Forma: "+(p.form||"Normal"),"Tipos: "+((p.types||[]).join(", ")||"—"),"","ESTADÍSTICAS BASE"];
+    const labels={hp:"PS",attack:"Ataque",defense:"Defensa",specialAttack:"Ataque especial",specialDefense:"Defensa especial",speed:"Velocidad"};
+    if(p.stats){for(const [key,label] of Object.entries(labels))lines.push(label+": "+p.stats[key]);}else lines.push("Estadísticas no disponibles.");
+    content.textContent=lines.join("\n");
   }
-
-  if(tab==="habilidades"){
-    content.textContent=(p.abilities||[]).join("\n")||"Sin datos de habilidades.";
-  }
-
-  if(tab==="movimientos"){
-    content.textContent=(p.moves||[]).join("\n")||"Sin datos de movimientos.";
-  }
-
-  if(tab==="habitat"){
-    const names=(p.habitats||[]).map(id=>habitatNames[id]||"");
-
-    content.textContent=
-      names.join("\n")+
-      "\n\n"+(p.ecology||"Sin descripción ecológica disponible.");
-  }
+  if(tab==="habilidades")content.textContent=(p.abilities||[]).map(a=>typeof a==="string"?a:a.name+(a.description?" — "+a.description:"")).join("\n\n")||"Sin datos de habilidades.";
+  if(tab==="movimientos")content.textContent=(p.moves||[]).map(m=>{if(typeof m==="string")return m;return m.name+" ["+m.type+", "+m.category+"] · Potencia: "+(m.power==null?"—":m.power)+" · Precisión: "+(m.accuracy==null?"—":m.accuracy+"%")+(m.description?"\n"+m.description:"");}).join("\n\n")||"Sin datos de movimientos.";
+  if(tab==="habitat"){const names=(p.habitats||[]).map(id=>habitatNames[id]||"");content.textContent=names.join("\n")+"\n\n"+(p.ecology||"Sin descripción ecológica disponible.");}
 }
-
 loadPokemon();
 </script>
 </body>
