@@ -1728,7 +1728,7 @@
       "nameEn": "Ninetales",
       "formLabel": null,
       "habitats": [
-        5
+        3
       ],
       "isMega": false,
       "introducedIn": "M-A",
@@ -23410,7 +23410,7 @@
       "nameEn": "Araquanid",
       "formLabel": null,
       "habitats": [
-        1
+        5
       ],
       "isMega": false,
       "introducedIn": "M-A",
@@ -39064,7 +39064,7 @@
       "nameEn": "Ninetales (Alolan Form)",
       "formLabel": null,
       "habitats": [
-        5
+        4
       ],
       "isMega": false,
       "introducedIn": "M-A",
