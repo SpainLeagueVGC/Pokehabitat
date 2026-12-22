@@ -33598,7 +33598,7 @@
     "number": 60,
     "name": "Araquanid",
     "habitats": [
-      1
+      5
     ],
     "form": null,
     "nationalDex": 752,
@@ -132455,7 +132455,7 @@
     "number": 224,
     "name": "Ninetales",
     "habitats": [
-      5
+      3
     ],
     "form": null,
     "nationalDex": 38,
@@ -133095,7 +133095,7 @@
     "number": 225,
     "name": "Ninetales de Alola",
     "habitats": [
-      5
+      4
     ],
     "form": null,
     "nationalDex": 38,
