@@ -453,11 +453,15 @@ button{
 .habitat-lookup input:focus{outline:2px solid #c63a42;outline-offset:2px}
 .habitat-lookup-help{font-size:11px;color:#46664b;margin:7px 0 0}
 .habitat-lookup-results{display:grid;gap:7px;margin-top:9px}
-.habitat-lookup-result{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:9px 10px;text-align:left;background:#faffed;border:2px solid #91ad7d;border-radius:7px;color:#244b32;cursor:pointer}
+.habitat-lookup-result{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:8px 10px;text-align:left;background:#faffed;border:2px solid #91ad7d;border-radius:7px;color:#244b32;cursor:pointer}
+.habitat-lookup-pokemon{display:flex;align-items:center;gap:8px;min-width:0;flex:1}
+.habitat-lookup-sprite{width:38px;height:38px;object-fit:contain;image-rendering:pixelated;flex:0 0 38px}
 .habitat-lookup-result strong{font-size:12px;min-width:0}
-.habitat-lookup-result span{font-size:10px;font-weight:bold;text-align:right;color:#24583b}
+.habitat-lookup-habitats{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:5px;font-size:10px;font-weight:bold;text-align:right;color:#24583b}
+.habitat-lookup-habitat{display:inline-flex;align-items:center;gap:4px}
+.habitat-lookup-habitat-icon{width:19px;height:19px;object-fit:contain;vertical-align:middle}
 .habitat-lookup-empty{padding:9px;font-size:12px;color:#58745b}
-@media(max-width:450px){.habitat-lookup{padding:10px}.habitat-lookup-result{align-items:flex-start;flex-direction:column;gap:4px}.habitat-lookup-result span{text-align:left}}
+@media(max-width:450px){.habitat-lookup{padding:10px}.habitat-lookup-result{gap:6px;padding:7px}.habitat-lookup-sprite{width:32px;height:32px;flex-basis:32px}.habitat-lookup-habitats{font-size:9px}.habitat-lookup-habitat-icon{width:16px;height:16px}}
 </style>
 </head>
 
@@ -606,12 +610,24 @@ function searchPokemonHabitat(){
     return ae-be||(a.p.name||"").localeCompare(b.p.name||"","es");
   }).slice(0,12);
   if(!matches.length){const empty=document.createElement("div");empty.className="habitat-lookup-empty";empty.textContent="No se ha encontrado ningún Pokémon con ese nombre.";results.appendChild(empty);return}
+  const habitatIcons={1:"🌳",2:"🌊",3:"🏜️",4:"⛰️",5:"💧"};
   matches.forEach(({p})=>{
     const ids=(p.habitats||[]).filter(id=>habitatNames[id]);
     const button=document.createElement("button");button.type="button";button.className="habitat-lookup-result";
+    const pokemonInfo=document.createElement("span");pokemonInfo.className="habitat-lookup-pokemon";
+    const sprite=document.createElement("img");sprite.className="habitat-lookup-sprite";sprite.src=p.image||"";sprite.alt="";sprite.loading="lazy";sprite.onerror=()=>{sprite.style.display="none"};
     const name=document.createElement("strong");name.textContent=p.name+(p.form&&!String(p.name).includes(p.form)?" · "+p.form:"");
-    const habitat=document.createElement("span");habitat.textContent=ids.length?ids.map(id=>habitatNames[id]).join(" · "):"Sin hábitat asignado";
-    button.append(name,habitat);
+    pokemonInfo.append(sprite,name);
+    const habitats=document.createElement("span");habitats.className="habitat-lookup-habitats";
+    if(ids.length){
+      ids.forEach(id=>{
+        const item=document.createElement("span");item.className="habitat-lookup-habitat";
+        const icon=document.createElement("span");icon.className="habitat-lookup-habitat-icon";icon.setAttribute("aria-hidden","true");icon.textContent=habitatIcons[id]||"";
+        const label=document.createElement("span");label.textContent=habitatNames[id];
+        item.append(icon,label);habitats.appendChild(item);
+      });
+    }else habitats.textContent="Sin hábitat asignado";
+    button.append(pokemonInfo,habitats);
     if(ids.length){button.addEventListener("click",()=>{document.getElementById("habitatLookupInput").value="";results.replaceChildren();chooseHabitat(ids[0]);document.getElementById("search").value=p.name;render()})}else button.disabled=true;
     results.appendChild(button);
   });
