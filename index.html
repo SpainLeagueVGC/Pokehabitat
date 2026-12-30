@@ -605,10 +605,12 @@ function searchPokemonHabitat(){
   results.replaceChildren();
   if(!query)return;
   if(!pokemon.length){const empty=document.createElement("div");empty.className="habitat-lookup-empty";empty.textContent="La Pokédex todavía se está cargando.";results.appendChild(empty);return}
-  const matches=pokemon.map(p=>({p,haystack:normalizeLookup([p.name,p.form,p.formLabel,p.nameEn].filter(Boolean).join(" "))})).filter(x=>x.haystack.includes(query)).sort((a,b)=>{
-    const ae=a.haystack.startsWith(query)?0:1,be=b.haystack.startsWith(query)?0:1;
-    return ae-be||(a.p.name||"").localeCompare(b.p.name||"","es");
-  }).slice(0,12);
+  const matches=pokemon.map(p=>{
+    const searchNames=[p.name,p.form,p.formLabel,p.nameEn].filter(Boolean).map(normalizeLookup);
+    return {p,searchNames};
+  }).filter(x=>x.searchNames.some(name=>name.startsWith(query))).sort((a,b)=>
+    (a.p.name||"").localeCompare(b.p.name||"","es")
+  ).slice(0,12);
   if(!matches.length){const empty=document.createElement("div");empty.className="habitat-lookup-empty";empty.textContent="No se ha encontrado ningún Pokémon con ese nombre.";results.appendChild(empty);return}
   const habitatIcons={1:"🌳",2:"🌊",3:"🏜️",4:"⛰️",5:"💧"};
   matches.forEach(({p})=>{
