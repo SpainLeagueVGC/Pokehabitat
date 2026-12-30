@@ -445,7 +445,20 @@ button{
 /* Item icons must fit the dedicated left-hand slot without being covered by the Pokemon sprite */
 .team-slot .team-slot-item{display:block!important;visibility:visible!important;opacity:1!important;width:38px!important;height:38px!important;max-width:38px!important;max-height:38px!important;object-fit:contain!important;position:relative;z-index:2}
 @media(max-width:520px){.team-slot .team-slot-item{width:27px!important;height:27px!important;max-width:27px!important;max-height:27px!important}}
-.instant-picker{position:relative;margin:5px 0 10px}.instant-picker input{width:100%;padding:11px;border:2px solid #71966a;border-radius:8px;background:#fbffed;color:#244b32;font:13px Verdana}.instant-selected{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.instant-chip{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:8px 11px;background:linear-gradient(180deg,#faffed,#d3e9c5);border:2px solid #6b9868;border-radius:10px;color:#244b32;font-size:11px;font-weight:bold;box-shadow:0 2px 0 #91ad7d}.instant-chip button{border:0;background:transparent;color:#8b3028;font-size:18px;font-weight:bold;cursor:pointer}.instant-results{position:absolute;z-index:30;top:100%;left:0;right:0;max-height:230px;overflow:auto;background:#fbffed;border:2px solid #71966a;border-radius:0 0 8px 8px;box-shadow:0 5px 12px #243b2540}.instant-option{display:block;width:100%;padding:9px 10px;text-align:left;border:0;border-bottom:1px solid #d5e4c9;background:transparent;color:#244b32;font:12px Verdana;cursor:pointer}.instant-option:hover{background:#dcebc7}.instant-empty{padding:10px;color:#58745b;font-size:12px}.instant-move-row{margin-top:9px}.instant-move-label{display:block;font-size:11px;font-weight:bold;color:#365b3d;margin-bottom:3px}.team-vrpaste-action{display:flex;justify-content:flex-end;margin:0 0 8px}.team-vrpaste-action button{min-height:34px;height:34px;padding:3px 10px;font-size:13px;line-height:1}.team-vrpaste-action img{width:76px!important;height:22px!important;object-fit:contain}\n</style>
+.instant-picker{position:relative;margin:5px 0 10px}.instant-picker input{width:100%;padding:11px;border:2px solid #71966a;border-radius:8px;background:#fbffed;color:#244b32;font:13px Verdana}.instant-selected{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.instant-chip{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:8px 11px;background:linear-gradient(180deg,#faffed,#d3e9c5);border:2px solid #6b9868;border-radius:10px;color:#244b32;font-size:11px;font-weight:bold;box-shadow:0 2px 0 #91ad7d}.instant-chip button{border:0;background:transparent;color:#8b3028;font-size:18px;font-weight:bold;cursor:pointer}.instant-results{position:absolute;z-index:30;top:100%;left:0;right:0;max-height:230px;overflow:auto;background:#fbffed;border:2px solid #71966a;border-radius:0 0 8px 8px;box-shadow:0 5px 12px #243b2540}.instant-option{display:block;width:100%;padding:9px 10px;text-align:left;border:0;border-bottom:1px solid #d5e4c9;background:transparent;color:#244b32;font:12px Verdana;cursor:pointer}.instant-option:hover{background:#dcebc7}.instant-empty{padding:10px;color:#58745b;font-size:12px}.instant-move-row{margin-top:9px}.instant-move-label{display:block;font-size:11px;font-weight:bold;color:#365b3d;margin-bottom:3px}.team-vrpaste-action{display:flex;justify-content:flex-end;margin:0 0 8px}.team-vrpaste-action button{min-height:34px;height:34px;padding:3px 10px;font-size:13px;line-height:1}.team-vrpaste-action img{width:76px!important;height:22px!important;object-fit:contain}\n
+/* Buscador rápido de hábitat desde la portada */
+.habitat-lookup{margin:0 0 18px;padding:13px;background:#e2efc9;border:3px solid #789c68;border-radius:10px}
+.habitat-lookup label{display:block;margin:0 0 7px;font:700 14px monospace;color:#24583b}
+.habitat-lookup input{display:block;width:100%;min-height:44px;padding:11px 12px;border:3px solid #59865c;border-radius:7px;background:#faffed;color:#244b32;font:14px Verdana,Arial,sans-serif}
+.habitat-lookup input:focus{outline:2px solid #c63a42;outline-offset:2px}
+.habitat-lookup-help{font-size:11px;color:#46664b;margin:7px 0 0}
+.habitat-lookup-results{display:grid;gap:7px;margin-top:9px}
+.habitat-lookup-result{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:9px 10px;text-align:left;background:#faffed;border:2px solid #91ad7d;border-radius:7px;color:#244b32;cursor:pointer}
+.habitat-lookup-result strong{font-size:12px;min-width:0}
+.habitat-lookup-result span{font-size:10px;font-weight:bold;text-align:right;color:#24583b}
+.habitat-lookup-empty{padding:9px;font-size:12px;color:#58745b}
+@media(max-width:450px){.habitat-lookup{padding:10px}.habitat-lookup-result{align-items:flex-start;flex-direction:column;gap:4px}.habitat-lookup-result span{text-align:left}}
+</style>
 </head>
 
 <body>
@@ -457,6 +470,13 @@ button{
 <main>
   <section id="homeView" class="panel">
     <h2>Selecciona un hábitat</h2><button class="team-entry" onclick="openTeamBuilder()">⚔ CONSTRUCTOR DE EQUIPOS</button>
+
+    <div class="habitat-lookup">
+      <label for="habitatLookupInput">¿Dónde vive este Pokémon?</label>
+      <input id="habitatLookupInput" type="search" placeholder="Escribe el nombre de un Pokémon…" autocomplete="off" oninput="searchPokemonHabitat()" aria-controls="habitatLookupResults" aria-describedby="habitatLookupHelp">
+      <p id="habitatLookupHelp" class="habitat-lookup-help">Busca un Pokémon y descubre en qué hábitat puedes encontrarlo.</p>
+      <div id="habitatLookupResults" class="habitat-lookup-results" aria-live="polite"></div>
+    </div>
 
     <div class="habitats">
       <button class="habitat h1" onclick="chooseHabitat(1)">
@@ -569,6 +589,32 @@ async function loadPokemon(){
     document.getElementById("count").textContent="No se han podido cargar los Pokémon.";
     console.error(error);
   }
+}
+
+
+function normalizeLookup(value){return String(value||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
+function searchPokemonHabitat(){
+  const input=document.getElementById("habitatLookupInput");
+  const results=document.getElementById("habitatLookupResults");
+  if(!input||!results)return;
+  const query=normalizeLookup(input.value);
+  results.replaceChildren();
+  if(!query)return;
+  if(!pokemon.length){const empty=document.createElement("div");empty.className="habitat-lookup-empty";empty.textContent="La Pokédex todavía se está cargando.";results.appendChild(empty);return}
+  const matches=pokemon.map(p=>({p,haystack:normalizeLookup([p.name,p.form,p.formLabel,p.nameEn].filter(Boolean).join(" "))})).filter(x=>x.haystack.includes(query)).sort((a,b)=>{
+    const ae=a.haystack.startsWith(query)?0:1,be=b.haystack.startsWith(query)?0:1;
+    return ae-be||(a.p.name||"").localeCompare(b.p.name||"","es");
+  }).slice(0,12);
+  if(!matches.length){const empty=document.createElement("div");empty.className="habitat-lookup-empty";empty.textContent="No se ha encontrado ningún Pokémon con ese nombre.";results.appendChild(empty);return}
+  matches.forEach(({p})=>{
+    const ids=(p.habitats||[]).filter(id=>habitatNames[id]);
+    const button=document.createElement("button");button.type="button";button.className="habitat-lookup-result";
+    const name=document.createElement("strong");name.textContent=p.name+(p.form&&!String(p.name).includes(p.form)?" · "+p.form:"");
+    const habitat=document.createElement("span");habitat.textContent=ids.length?ids.map(id=>habitatNames[id]).join(" · "):"Sin hábitat asignado";
+    button.append(name,habitat);
+    if(ids.length){button.addEventListener("click",()=>{document.getElementById("habitatLookupInput").value="";results.replaceChildren();chooseHabitat(ids[0]);document.getElementById("search").value=p.name;render()})}else button.disabled=true;
+    results.appendChild(button);
+  });
 }
 
 function showAppSection(section,habitatId){
