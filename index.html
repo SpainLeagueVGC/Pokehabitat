@@ -601,6 +601,12 @@ function goHome(){
 history.replaceState({pokehabitatSection:"home"},"",location.pathname+location.search);
 window.addEventListener("popstate",event=>{
   const state=event.state||{};
+  if(state.pokemonModal){
+    showAppSection("habitat",state.habitatId);
+    document.getElementById("pokemonModal").classList.remove("hidden");
+    return;
+  }
+  hideModal();
   const section=["home","habitat","team"].includes(state.pokehabitatSection)?state.pokehabitatSection:"home";
   if(section==="team"){saveTeamDraft();showAppSection("team");}
   else showAppSection(section,state.habitatId);
@@ -693,6 +699,7 @@ function openPokemon(p){
   selectedPokemon=p;
   document.getElementById("modalImage").src=p.image||"";
   document.getElementById("modalName").textContent=p.name||"Pokémon";
+  history.pushState({pokehabitatSection:"habitat",habitatId:activeHabitat,pokemonModal:true},"",location.pathname+location.search+"#pokemon-"+(p.id||p.number||"ficha"));
   document.getElementById("pokemonModal").classList.remove("hidden");
   showTab("datos");
 }
@@ -702,7 +709,10 @@ function hideModal(){
 }
 
 function closeModal(event){
-  if(event.target.id==="pokemonModal")hideModal();
+  if(event.target.id==="pokemonModal"){
+    if(history.state?.pokemonModal)history.back();
+    else hideModal();
+  }
 }
 
 const typeInfo={
