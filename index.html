@@ -596,7 +596,7 @@ async function loadPokemon(){
 }
 
 
-function normalizeLookup(value){return String(value||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
+function normalizeLookup(value){return String(value||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
 function searchPokemonHabitat(){
   const input=document.getElementById("habitatLookupInput");
   const results=document.getElementById("habitatLookupResults");
