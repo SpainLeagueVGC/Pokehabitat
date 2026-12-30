@@ -1,6 +1,6 @@
 {
   "source": "SpainLeague/pokemon-champions-builder champions-catalog.json",
-  "habitatRosterCount": 272,
+  "habitatRosterCount": 274,
   "forms": [
     {
       "formId": "venusaur",
@@ -44562,6 +44562,1181 @@
         "uproar",
         "yawn"
       ]
+    },
+    {
+      "formId": "tauros-paldea-fire",
+      "nationalDex": 128,
+      "name": "Tauros de Paldea (raza Ardiente)",
+      "nameEn": "Tauros (Paldean Form (Blaze Breed))",
+      "formLabel": "Forma de Paldea (Variedad Ardiente)",
+      "habitats": [
+        3
+      ],
+      "isMega": false,
+      "introducedIn": "M-A",
+      "types": [
+        "fighting",
+        "fire"
+      ],
+      "stats": {
+        "hp": 75,
+        "attack": 110,
+        "defense": 105,
+        "specialAttack": 30,
+        "specialDefense": 70,
+        "speed": 100
+      },
+      "abilityIds": [
+        "intimidate",
+        "angerpoint",
+        "cudchew"
+      ],
+      "moveIds": [
+        "bodypress",
+        "bodyslam",
+        "bulkup",
+        "bulldoze",
+        "closecombat",
+        "curse",
+        "dig",
+        "doubleedge",
+        "drillrun",
+        "earthquake",
+        "endeavor",
+        "endure",
+        "facade",
+        "fireblast",
+        "firespin",
+        "flamecharge",
+        "flamethrower",
+        "flareblitz",
+        "gigaimpact",
+        "highhorsepower",
+        "hyperbeam",
+        "ironhead",
+        "irontail",
+        "lashout",
+        "megahorn",
+        "outrage",
+        "overheat",
+        "protect",
+        "ragingbull",
+        "raindance",
+        "rest",
+        "reversal",
+        "rockslide",
+        "rocktomb",
+        "round",
+        "sandstorm",
+        "scaryface",
+        "sleeptalk",
+        "smartstrike",
+        "snore",
+        "stompingtantrum",
+        "stoneedge",
+        "substitute",
+        "sunnyday",
+        "swagger",
+        "temperflare",
+        "thief",
+        "thrash",
+        "trailblaze",
+        "uproar",
+        "wildcharge",
+        "willowisp",
+        "zenheadbutt"
+      ],
+      "abilities": [
+        {
+          "id": "intimidate",
+          "name": "Intimidación",
+          "nameEn": "Intimidate",
+          "description": ""
+        },
+        {
+          "id": "angerpoint",
+          "name": "Irascible",
+          "nameEn": "Anger Point",
+          "description": ""
+        },
+        {
+          "id": "cudchew",
+          "name": "Rumia",
+          "nameEn": "Cud Chew",
+          "description": ""
+        }
+      ],
+      "moves": [
+        {
+          "id": "assurance",
+          "name": "Buena Baza",
+          "nameEn": "Assurance",
+          "type": "dark",
+          "category": "physical",
+          "power": 60,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "bodypress",
+          "name": "Plancha Corporal",
+          "nameEn": "Body Press",
+          "type": "fighting",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "bodyslam",
+          "name": "Golpe Cuerpo",
+          "nameEn": "Body Slam",
+          "type": "normal",
+          "category": "physical",
+          "power": 85,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "bulkup",
+          "name": "Corpulencia",
+          "nameEn": "Bulk Up",
+          "type": "fighting",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "bulldoze",
+          "name": "Terratemblor",
+          "nameEn": "Bulldoze",
+          "type": "ground",
+          "category": "physical",
+          "power": 60,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "closecombat",
+          "name": "A Bocajarro",
+          "nameEn": "Close Combat",
+          "type": "fighting",
+          "category": "physical",
+          "power": 120,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "curse",
+          "name": "Maldición",
+          "nameEn": "Curse",
+          "type": "ghost",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "dig",
+          "name": "Excavar",
+          "nameEn": "Dig",
+          "type": "ground",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "doubleedge",
+          "name": "Doble Filo",
+          "nameEn": "Double-Edge",
+          "type": "normal",
+          "category": "physical",
+          "power": 120,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "drillrun",
+          "name": "Taladradora",
+          "nameEn": "Drill Run",
+          "type": "ground",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 95,
+          "description": ""
+        },
+        {
+          "id": "earthquake",
+          "name": "Terremoto",
+          "nameEn": "Earthquake",
+          "type": "ground",
+          "category": "physical",
+          "power": 100,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "endeavor",
+          "name": "Esfuerzo",
+          "nameEn": "Endeavor",
+          "type": "normal",
+          "category": "physical",
+          "power": 0,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "endure",
+          "name": "Aguante",
+          "nameEn": "Endure",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "facade",
+          "name": "Fachada",
+          "nameEn": "Facade",
+          "type": "normal",
+          "category": "physical",
+          "power": 70,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "gigaimpact",
+          "name": "Gigaimpacto",
+          "nameEn": "Giga Impact",
+          "type": "normal",
+          "category": "physical",
+          "power": 150,
+          "accuracy": 90,
+          "description": ""
+        },
+        {
+          "id": "highhorsepower",
+          "name": "Fuerza Equina",
+          "nameEn": "High Horsepower",
+          "type": "ground",
+          "category": "physical",
+          "power": 95,
+          "accuracy": 95,
+          "description": ""
+        },
+        {
+          "id": "hyperbeam",
+          "name": "Hiperrayo",
+          "nameEn": "Hyper Beam",
+          "type": "normal",
+          "category": "special",
+          "power": 150,
+          "accuracy": 90,
+          "description": ""
+        },
+        {
+          "id": "ironhead",
+          "name": "Cabeza de Hierro",
+          "nameEn": "Iron Head",
+          "type": "steel",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "irontail",
+          "name": "Cola Férrea",
+          "nameEn": "Iron Tail",
+          "type": "steel",
+          "category": "physical",
+          "power": 100,
+          "accuracy": 75,
+          "description": ""
+        },
+        {
+          "id": "lashout",
+          "name": "Desahogo",
+          "nameEn": "Lash Out",
+          "type": "dark",
+          "category": "physical",
+          "power": 75,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "megahorn",
+          "name": "Megacuerno",
+          "nameEn": "Megahorn",
+          "type": "bug",
+          "category": "physical",
+          "power": 120,
+          "accuracy": 85,
+          "description": ""
+        },
+        {
+          "id": "outrage",
+          "name": "Enfado",
+          "nameEn": "Outrage",
+          "type": "dragon",
+          "category": "physical",
+          "power": 120,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "protect",
+          "name": "Protección",
+          "nameEn": "Protect",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "ragingbull",
+          "name": "Furia Taurina",
+          "nameEn": "Raging Bull",
+          "type": "normal",
+          "category": "physical",
+          "power": 90,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "raindance",
+          "name": "Danza Lluvia",
+          "nameEn": "Rain Dance",
+          "type": "water",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "rest",
+          "name": "Descanso",
+          "nameEn": "Rest",
+          "type": "psychic",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "reversal",
+          "name": "Inversión",
+          "nameEn": "Reversal",
+          "type": "fighting",
+          "category": "physical",
+          "power": 0,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "rockslide",
+          "name": "Avalancha",
+          "nameEn": "Rock Slide",
+          "type": "rock",
+          "category": "physical",
+          "power": 75,
+          "accuracy": 90,
+          "description": ""
+        },
+        {
+          "id": "rocktomb",
+          "name": "Tumba Rocas",
+          "nameEn": "Rock Tomb",
+          "type": "rock",
+          "category": "physical",
+          "power": 60,
+          "accuracy": 95,
+          "description": ""
+        },
+        {
+          "id": "round",
+          "name": "Canon",
+          "nameEn": "Round",
+          "type": "normal",
+          "category": "special",
+          "power": 60,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "sandstorm",
+          "name": "Tormenta de Arena",
+          "nameEn": "Sandstorm",
+          "type": "rock",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "scaryface",
+          "name": "Cara Susto",
+          "nameEn": "Scary Face",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "sleeptalk",
+          "name": "Sonámbulo",
+          "nameEn": "Sleep Talk",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "smartstrike",
+          "name": "Cuerno Certero",
+          "nameEn": "Smart Strike",
+          "type": "steel",
+          "category": "physical",
+          "power": 70,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "snore",
+          "name": "Ronquido",
+          "nameEn": "Snore",
+          "type": "normal",
+          "category": "special",
+          "power": 50,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "stompingtantrum",
+          "name": "Pataleta",
+          "nameEn": "Stomping Tantrum",
+          "type": "ground",
+          "category": "physical",
+          "power": 75,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "stoneedge",
+          "name": "Roca Afilada",
+          "nameEn": "Stone Edge",
+          "type": "rock",
+          "category": "physical",
+          "power": 100,
+          "accuracy": 80,
+          "description": ""
+        },
+        {
+          "id": "substitute",
+          "name": "Sustituto",
+          "nameEn": "Substitute",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "sunnyday",
+          "name": "Día Soleado",
+          "nameEn": "Sunny Day",
+          "type": "fire",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "surf",
+          "name": "Surf",
+          "nameEn": "Surf",
+          "type": "water",
+          "category": "special",
+          "power": 90,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "swagger",
+          "name": "Fanfarronear",
+          "nameEn": "Swagger",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 85,
+          "description": ""
+        },
+        {
+          "id": "thief",
+          "name": "Ladrón",
+          "nameEn": "Thief",
+          "type": "dark",
+          "category": "physical",
+          "power": 60,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "thrash",
+          "name": "Saña",
+          "nameEn": "Thrash",
+          "type": "normal",
+          "category": "physical",
+          "power": 120,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "throatchop",
+          "name": "Golpe Mordaza",
+          "nameEn": "Throat Chop",
+          "type": "dark",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "trailblaze",
+          "name": "Abrecaminos",
+          "nameEn": "Trailblaze",
+          "type": "grass",
+          "category": "physical",
+          "power": 50,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "uproar",
+          "name": "Alboroto",
+          "nameEn": "Uproar",
+          "type": "normal",
+          "category": "special",
+          "power": 90,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "wildcharge",
+          "name": "Voltio Cruel",
+          "nameEn": "Wild Charge",
+          "type": "electric",
+          "category": "physical",
+          "power": 90,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "zenheadbutt",
+          "name": "Cabezazo Zen",
+          "nameEn": "Zen Headbutt",
+          "type": "psychic",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 90,
+          "description": ""
+        }
+      ],
+      "image": "https://play.pokemonshowdown.com/sprites/dex/tauros-paldeablaze.png",
+      "spriteKey": "tauros-paldea-fire"
+    },
+    {
+      "formId": "tauros-paldea-water",
+      "nationalDex": 128,
+      "name": "Tauros de Paldea (raza Acuática)",
+      "nameEn": "Tauros (Paldean Form (Aqua Breed))",
+      "formLabel": "Forma de Paldea (Variedad Acuática)",
+      "habitats": [
+        3
+      ],
+      "isMega": false,
+      "introducedIn": "M-A",
+      "types": [
+        "fighting",
+        "water"
+      ],
+      "stats": {
+        "hp": 75,
+        "attack": 110,
+        "defense": 105,
+        "specialAttack": 30,
+        "specialDefense": 70,
+        "speed": 100
+      },
+      "abilityIds": [
+        "intimidate",
+        "angerpoint",
+        "cudchew"
+      ],
+      "moveIds": [
+        "aquajet",
+        "bodypress",
+        "bodyslam",
+        "bulkup",
+        "bulldoze",
+        "chillingwater",
+        "closecombat",
+        "curse",
+        "dig",
+        "doubleedge",
+        "drillrun",
+        "earthquake",
+        "endeavor",
+        "endure",
+        "facade",
+        "gigaimpact",
+        "highhorsepower",
+        "hydropump",
+        "hyperbeam",
+        "ironhead",
+        "irontail",
+        "lashout",
+        "liquidation",
+        "megahorn",
+        "outrage",
+        "protect",
+        "ragingbull",
+        "raindance",
+        "rest",
+        "reversal",
+        "rockslide",
+        "rocktomb",
+        "round",
+        "sandstorm",
+        "scaryface",
+        "sleeptalk",
+        "smartstrike",
+        "snore",
+        "stompingtantrum",
+        "stoneedge",
+        "substitute",
+        "surf",
+        "swagger",
+        "thief",
+        "thrash",
+        "trailblaze",
+        "uproar",
+        "waterpulse",
+        "wavecrash",
+        "whirlpool",
+        "wildcharge",
+        "zenheadbutt"
+      ],
+      "abilities": [
+        {
+          "id": "intimidate",
+          "name": "Intimidación",
+          "nameEn": "Intimidate",
+          "description": ""
+        },
+        {
+          "id": "angerpoint",
+          "name": "Irascible",
+          "nameEn": "Anger Point",
+          "description": ""
+        },
+        {
+          "id": "cudchew",
+          "name": "Rumia",
+          "nameEn": "Cud Chew",
+          "description": ""
+        }
+      ],
+      "moves": [
+        {
+          "id": "assurance",
+          "name": "Buena Baza",
+          "nameEn": "Assurance",
+          "type": "dark",
+          "category": "physical",
+          "power": 60,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "bodypress",
+          "name": "Plancha Corporal",
+          "nameEn": "Body Press",
+          "type": "fighting",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "bodyslam",
+          "name": "Golpe Cuerpo",
+          "nameEn": "Body Slam",
+          "type": "normal",
+          "category": "physical",
+          "power": 85,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "bulkup",
+          "name": "Corpulencia",
+          "nameEn": "Bulk Up",
+          "type": "fighting",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "bulldoze",
+          "name": "Terratemblor",
+          "nameEn": "Bulldoze",
+          "type": "ground",
+          "category": "physical",
+          "power": 60,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "closecombat",
+          "name": "A Bocajarro",
+          "nameEn": "Close Combat",
+          "type": "fighting",
+          "category": "physical",
+          "power": 120,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "curse",
+          "name": "Maldición",
+          "nameEn": "Curse",
+          "type": "ghost",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "dig",
+          "name": "Excavar",
+          "nameEn": "Dig",
+          "type": "ground",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "doubleedge",
+          "name": "Doble Filo",
+          "nameEn": "Double-Edge",
+          "type": "normal",
+          "category": "physical",
+          "power": 120,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "drillrun",
+          "name": "Taladradora",
+          "nameEn": "Drill Run",
+          "type": "ground",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 95,
+          "description": ""
+        },
+        {
+          "id": "earthquake",
+          "name": "Terremoto",
+          "nameEn": "Earthquake",
+          "type": "ground",
+          "category": "physical",
+          "power": 100,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "endeavor",
+          "name": "Esfuerzo",
+          "nameEn": "Endeavor",
+          "type": "normal",
+          "category": "physical",
+          "power": 0,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "endure",
+          "name": "Aguante",
+          "nameEn": "Endure",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "facade",
+          "name": "Fachada",
+          "nameEn": "Facade",
+          "type": "normal",
+          "category": "physical",
+          "power": 70,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "gigaimpact",
+          "name": "Gigaimpacto",
+          "nameEn": "Giga Impact",
+          "type": "normal",
+          "category": "physical",
+          "power": 150,
+          "accuracy": 90,
+          "description": ""
+        },
+        {
+          "id": "highhorsepower",
+          "name": "Fuerza Equina",
+          "nameEn": "High Horsepower",
+          "type": "ground",
+          "category": "physical",
+          "power": 95,
+          "accuracy": 95,
+          "description": ""
+        },
+        {
+          "id": "hyperbeam",
+          "name": "Hiperrayo",
+          "nameEn": "Hyper Beam",
+          "type": "normal",
+          "category": "special",
+          "power": 150,
+          "accuracy": 90,
+          "description": ""
+        },
+        {
+          "id": "ironhead",
+          "name": "Cabeza de Hierro",
+          "nameEn": "Iron Head",
+          "type": "steel",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "irontail",
+          "name": "Cola Férrea",
+          "nameEn": "Iron Tail",
+          "type": "steel",
+          "category": "physical",
+          "power": 100,
+          "accuracy": 75,
+          "description": ""
+        },
+        {
+          "id": "lashout",
+          "name": "Desahogo",
+          "nameEn": "Lash Out",
+          "type": "dark",
+          "category": "physical",
+          "power": 75,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "megahorn",
+          "name": "Megacuerno",
+          "nameEn": "Megahorn",
+          "type": "bug",
+          "category": "physical",
+          "power": 120,
+          "accuracy": 85,
+          "description": ""
+        },
+        {
+          "id": "outrage",
+          "name": "Enfado",
+          "nameEn": "Outrage",
+          "type": "dragon",
+          "category": "physical",
+          "power": 120,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "protect",
+          "name": "Protección",
+          "nameEn": "Protect",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "ragingbull",
+          "name": "Furia Taurina",
+          "nameEn": "Raging Bull",
+          "type": "normal",
+          "category": "physical",
+          "power": 90,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "raindance",
+          "name": "Danza Lluvia",
+          "nameEn": "Rain Dance",
+          "type": "water",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "rest",
+          "name": "Descanso",
+          "nameEn": "Rest",
+          "type": "psychic",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "reversal",
+          "name": "Inversión",
+          "nameEn": "Reversal",
+          "type": "fighting",
+          "category": "physical",
+          "power": 0,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "rockslide",
+          "name": "Avalancha",
+          "nameEn": "Rock Slide",
+          "type": "rock",
+          "category": "physical",
+          "power": 75,
+          "accuracy": 90,
+          "description": ""
+        },
+        {
+          "id": "rocktomb",
+          "name": "Tumba Rocas",
+          "nameEn": "Rock Tomb",
+          "type": "rock",
+          "category": "physical",
+          "power": 60,
+          "accuracy": 95,
+          "description": ""
+        },
+        {
+          "id": "round",
+          "name": "Canon",
+          "nameEn": "Round",
+          "type": "normal",
+          "category": "special",
+          "power": 60,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "sandstorm",
+          "name": "Tormenta de Arena",
+          "nameEn": "Sandstorm",
+          "type": "rock",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "scaryface",
+          "name": "Cara Susto",
+          "nameEn": "Scary Face",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "sleeptalk",
+          "name": "Sonámbulo",
+          "nameEn": "Sleep Talk",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "smartstrike",
+          "name": "Cuerno Certero",
+          "nameEn": "Smart Strike",
+          "type": "steel",
+          "category": "physical",
+          "power": 70,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "snore",
+          "name": "Ronquido",
+          "nameEn": "Snore",
+          "type": "normal",
+          "category": "special",
+          "power": 50,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "stompingtantrum",
+          "name": "Pataleta",
+          "nameEn": "Stomping Tantrum",
+          "type": "ground",
+          "category": "physical",
+          "power": 75,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "stoneedge",
+          "name": "Roca Afilada",
+          "nameEn": "Stone Edge",
+          "type": "rock",
+          "category": "physical",
+          "power": 100,
+          "accuracy": 80,
+          "description": ""
+        },
+        {
+          "id": "substitute",
+          "name": "Sustituto",
+          "nameEn": "Substitute",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "sunnyday",
+          "name": "Día Soleado",
+          "nameEn": "Sunny Day",
+          "type": "fire",
+          "category": "status",
+          "power": 0,
+          "accuracy": 101,
+          "description": ""
+        },
+        {
+          "id": "surf",
+          "name": "Surf",
+          "nameEn": "Surf",
+          "type": "water",
+          "category": "special",
+          "power": 90,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "swagger",
+          "name": "Fanfarronear",
+          "nameEn": "Swagger",
+          "type": "normal",
+          "category": "status",
+          "power": 0,
+          "accuracy": 85,
+          "description": ""
+        },
+        {
+          "id": "thief",
+          "name": "Ladrón",
+          "nameEn": "Thief",
+          "type": "dark",
+          "category": "physical",
+          "power": 60,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "thrash",
+          "name": "Saña",
+          "nameEn": "Thrash",
+          "type": "normal",
+          "category": "physical",
+          "power": 120,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "throatchop",
+          "name": "Golpe Mordaza",
+          "nameEn": "Throat Chop",
+          "type": "dark",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "trailblaze",
+          "name": "Abrecaminos",
+          "nameEn": "Trailblaze",
+          "type": "grass",
+          "category": "physical",
+          "power": 50,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "uproar",
+          "name": "Alboroto",
+          "nameEn": "Uproar",
+          "type": "normal",
+          "category": "special",
+          "power": 90,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "wildcharge",
+          "name": "Voltio Cruel",
+          "nameEn": "Wild Charge",
+          "type": "electric",
+          "category": "physical",
+          "power": 90,
+          "accuracy": 100,
+          "description": ""
+        },
+        {
+          "id": "zenheadbutt",
+          "name": "Cabezazo Zen",
+          "nameEn": "Zen Headbutt",
+          "type": "psychic",
+          "category": "physical",
+          "power": 80,
+          "accuracy": 90,
+          "description": ""
+        }
+      ],
+      "image": "https://play.pokemonshowdown.com/sprites/dex/tauros-paldeaaqua.png",
+      "spriteKey": "tauros-paldea-water"
     }
   ],
   "items": [
