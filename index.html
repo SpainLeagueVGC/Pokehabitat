@@ -602,7 +602,7 @@ history.replaceState({pokehabitatSection:"home"},"",location.pathname+location.s
 window.addEventListener("popstate",event=>{
   const state=event.state||{};
   if(state.pokemonModal){showAppSection("habitat",state.habitatId);document.getElementById("pokemonModal").classList.remove("hidden");return;}
-  if(history.state?.teamModal==="megaAbilityDialog"||document.querySelector('.team-dynamic-modal[data-modal-id="megaAbilityDialog"]')){history.pushState({...state,teamModal:"megaAbilityDialog"},"",location.pathname+location.search+"#megaAbilityDialog");return;}
+  if(state.teamModal==="megaAbilityDialog"){history.pushState({...state,teamModal:"megaAbilityDialog"},"",location.pathname+location.search+"#megaAbilityDialog");return;}
   hideModal();
   ["teamPicker","teamConfigModal","teamImport"].forEach(id=>document.getElementById(id)?.classList.toggle("hidden",state.teamModal!==id));
   document.querySelectorAll(".team-dynamic-modal").forEach(el=>{if(el.dataset.modalId!==state.teamModal)el.remove()});
