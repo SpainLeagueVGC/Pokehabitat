@@ -48711,6 +48711,16 @@
       "description": ""
     },
     {
+      "id": "bittermalice",
+      "name": "Rencor Reprimido",
+      "type": "ghost",
+      "category": "special",
+      "power": 75,
+      "accuracy": 100,
+      "description": "",
+      "nameEn": "Bitter Malice"
+    },
+    {
       "id": "blastburn",
       "name": "Anillo Ígneo",
       "nameEn": "Blast Burn",
@@ -48929,6 +48939,16 @@
       "power": 0,
       "accuracy": 101,
       "description": ""
+    },
+    {
+      "id": "ceaselessedge",
+      "name": "Tajo Metralla",
+      "type": "dark",
+      "category": "physical",
+      "power": 65,
+      "accuracy": 90,
+      "description": "",
+      "nameEn": "Ceaseless Edge"
     },
     {
       "id": "charge",
@@ -49599,6 +49619,16 @@
       "power": 0,
       "accuracy": 100,
       "description": ""
+    },
+    {
+      "id": "eeriespell",
+      "name": "Conjuro Funesto",
+      "type": "psychic",
+      "category": "special",
+      "power": 80,
+      "accuracy": 100,
+      "description": "",
+      "nameEn": "Eerie Spell"
     },
     {
       "id": "electricterrain",
@@ -50641,6 +50671,16 @@
       "description": ""
     },
     {
+      "id": "infernalparade",
+      "name": "Marcha Espectral",
+      "type": "ghost",
+      "category": "special",
+      "power": 65,
+      "accuracy": 100,
+      "description": "",
+      "nameEn": "Infernal Parade"
+    },
+    {
       "id": "inferno",
       "name": "Infierno",
       "nameEn": "Inferno",
@@ -51199,6 +51239,16 @@
       "power": 30,
       "accuracy": 100,
       "description": ""
+    },
+    {
+      "id": "mountaingale",
+      "name": "Viento Carámbano",
+      "type": "ice",
+      "category": "physical",
+      "power": 120,
+      "accuracy": 85,
+      "description": "",
+      "nameEn": "Mountain Gale"
     },
     {
       "id": "muddywater",
@@ -52191,6 +52241,16 @@
       "description": ""
     },
     {
+      "id": "shelter",
+      "name": "Retracción",
+      "type": "steel",
+      "category": "status",
+      "power": 0,
+      "accuracy": 101,
+      "description": "",
+      "nameEn": "Shelter"
+    },
+    {
       "id": "shiftgear",
       "name": "Cambio de Marcha",
       "nameEn": "Shift Gear",
@@ -52329,6 +52389,16 @@
       "power": 70,
       "accuracy": 101,
       "description": ""
+    },
+    {
+      "id": "snaptrap",
+      "name": "Cepo",
+      "type": "grass",
+      "category": "physical",
+      "power": 35,
+      "accuracy": 100,
+      "description": "",
+      "nameEn": "Snap Trap"
     },
     {
       "id": "snarl",
@@ -53109,6 +53179,16 @@
       "power": 0,
       "accuracy": 101,
       "description": ""
+    },
+    {
+      "id": "triplearrows",
+      "name": "Triple Flecha",
+      "type": "fighting",
+      "category": "physical",
+      "power": 90,
+      "accuracy": 100,
+      "description": "",
+      "nameEn": "Triple Arrows"
     },
     {
       "id": "tripleaxel",
