@@ -678,11 +678,28 @@ function closeTeamModal(id){if(history.state?.teamModal===id)history.back();else
 
 function options(){
   const habitatPokemon=pokemon.filter(p=>(p.habitats||[]).includes(activeHabitat));
-  fillSelect("typeFilter",habitatPokemon.flatMap(p=>p.types||[]),"Todos los tipos");
+  fillTypeFilter();
   fillSelect("abilityFilter",habitatPokemon.flatMap(p=>(p.abilities||[]).map(a=>typeof a==="string"?a:a.name)),"Todas las habilidades");
   fillSelect("moveFilter",habitatPokemon.flatMap(p=>(p.moves||[]).map(a=>typeof a==="string"?a:a.name)),"Todos los movimientos");
 }
 
+
+function fillTypeFilter(){
+  const select=document.getElementById("typeFilter");
+  const previous=select.value;
+  select.replaceChildren();
+  const first=document.createElement("option");
+  first.value="";
+  first.textContent="Todos los tipos";
+  select.appendChild(first);
+  Object.keys(typeInfo).forEach(key=>{
+    const option=document.createElement("option");
+    option.value=key;
+    option.textContent=typeInfo[key][0];
+    select.appendChild(option);
+  });
+  select.value=Object.prototype.hasOwnProperty.call(typeInfo,previous)?previous:"";
+}
 function fillSelect(id,values,defaultText){
   const select=document.getElementById(id);
   const previous=select.value;
