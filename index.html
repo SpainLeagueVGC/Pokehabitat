@@ -1070,6 +1070,18 @@ async function exportTeam(){
   (p.selectedMoves||[]).filter(Boolean).forEach(id=>{const move=p.moves.find(x=>x.id===id);if(move)lines.push("- "+move.nameEn)});
   return lines.join("\n")
  }).join("\n\n");
+ // En la app Android, delegar la creación del VRPaste al generador nativo.
+ // En navegadores normales, continuar con el flujo web existente sin cambios.
+ const androidBridge=window.SpainLeagueBridge;
+ if(androidBridge&&typeof androidBridge.generateVrPaste==="function"){
+  try{
+   androidBridge.generateVrPaste(text);
+  }catch(error){
+   console.error("No se pudo enviar el equipo al generador VRPastes de Android.",error);
+   alert("No se ha podido enviar el equipo al generador VRPastes de Pokémon Champions Builder.");
+  }
+  return;
+ }
  const pasteWindow=window.open("https://www.vrpastes.com/","_blank");
  const box=document.getElementById("teamExport");
  box.classList.remove("hidden");box.replaceChildren();
