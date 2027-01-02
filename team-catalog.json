@@ -15337,7 +15337,7 @@
       "nameEn": "Sableye",
       "formLabel": null,
       "habitats": [
-        4
+        5
       ],
       "isMega": false,
       "introducedIn": "M-A",
@@ -15458,7 +15458,7 @@
       "nameEn": "Mega Sableye",
       "formLabel": "Mega-Sableye",
       "habitats": [
-        4
+        5
       ],
       "isMega": true,
       "introducedIn": "M-A",
