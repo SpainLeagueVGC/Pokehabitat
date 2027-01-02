@@ -1056,6 +1056,32 @@ function renderTeamAnalysis(){
   box.append(title,wrap);
 }
 function teamLegality(){const m=teamSlots.filter(Boolean),issues=[];if(!m.length)issues.push("Añade al menos un Pokémon.");const dex=m.map(x=>x.nationalDex);if(new Set(dex).size!==dex.length)issues.push("Hay números de Pokédex repetidos.");const held=m.map(x=>x.itemId).filter(Boolean);if(new Set(held).size!==held.length)issues.push("Hay objetos repetidos.");m.forEach(p=>{if(!p.abilityId)issues.push("Falta habilidad en "+p.name+".");if(p.isMega&&p.itemId!==megaStones[p.formId])issues.push(p.name+" necesita su megapiedra.");if(p.isMega){const base=teamCatalog.forms.find(x=>x.nationalDex===p.nationalDex&&!x.isMega);if(base&&base.abilities.length>1&&!p.baseAbilityId)issues.push("Falta habilidad base de "+p.name+".")}if(!teamHabitat||!p.habitats?.includes(teamHabitat))issues.push(p.name+" no pertenece al hábitat activo.");const selected=(p.selectedMoves||[]).filter(Boolean);if(selected.some(id=>!p.moves.some(x=>x.id===id)))issues.push("Movimiento no disponible para "+p.name+".");if(new Set(selected).size!==selected.length)issues.push(p.name+" tiene movimientos repetidos.");});return issues}
+function showdownSpeciesName(p){
+ const raw=String(p?.formId||"").trim().toLowerCase();
+ if(!raw) return String(p?.nameEn||"");
+ const aliases={
+  "mr-mime":"Mr. Mime","mr-rime":"Mr. Rime","mime-jr":"Mime Jr.",
+  "type-null":"Type: Null","nidoran-f":"Nidoran-F","nidoran-m":"Nidoran-M",
+  "indeedee-f":"Indeedee-F","basculegion-f":"Basculegion-F",
+  "floette-eternal":"Floette-Eternal",
+  "tauros-paldea":"Tauros-Paldea-Combat",
+  "tauros-paldea-fire":"Tauros-Paldea-Blaze",
+  "tauros-paldea-water":"Tauros-Paldea-Aqua",
+  "rotom-fan":"Fan Rotom","rotom-frost":"Frost Rotom",
+  "rotom-heat":"Heat Rotom","rotom-mow":"Mow Rotom","rotom-wash":"Wash Rotom"
+ };
+ if(aliases[raw]) return aliases[raw];
+ const titleSlug=value=>value.split("-").filter(Boolean).map(part=>part.charAt(0).toUpperCase()+part.slice(1)).join("-");
+ const megaMatch=raw.match(/^(.*?)-mega(?:-([xyz]))?$/);
+ if(p.isMega||megaMatch){
+  const baseId=megaMatch?megaMatch[1]:raw.replace(/-mega(?:-[xyz])?$/,"");
+  const variant=megaMatch?.[2]||"";
+  const baseAliases={"mr-mime":"Mr. Mime","mime-jr":"Mime Jr.","type-null":"Type: Null"};
+  const base=baseAliases[baseId]||titleSlug(baseId);
+  return base+"-Mega"+(variant?"-"+variant.toUpperCase():"");
+ }
+ return titleSlug(raw);
+}
 async function exportTeam(){
  const issues=teamLegality();
  if(issues.length){alert("No se puede exportar todavía:\n"+issues.join("\n"));return}
@@ -1063,7 +1089,7 @@ async function exportTeam(){
  const text=m.map(p=>{
   const nature=(p.natureId||"hardy").charAt(0).toUpperCase()+(p.natureId||"hardy").slice(1);
   const evNames={hp:"HP",attack:"Atk",defense:"Def",specialAttack:"SpA",specialDefense:"SpD",speed:"Spe"};
-  const lines=[(p.nickname?p.nickname+" ("+p.nameEn+")":p.nameEn)+(p.itemId?" @ "+(teamCatalog.items.find(x=>x.id===p.itemId)?.nameEn||p.itemId):""),"Ability: "+((p.isMega?(teamCatalog.forms.find(x=>x.nationalDex===p.nationalDex&&!x.isMega)?.abilities.find(x=>x.id===p.baseAbilityId)):p.abilities.find(x=>x.id===p.abilityId))?.nameEn||""),"Level: 50"];
+  const lines=[(p.nickname?p.nickname+" ("+showdownSpeciesName(p)+")":showdownSpeciesName(p))+(p.itemId?" @ "+(teamCatalog.items.find(x=>x.id===p.itemId)?.nameEn||p.itemId):""),"Ability: "+((p.isMega?(teamCatalog.forms.find(x=>x.nationalDex===p.nationalDex&&!x.isMega)?.abilities.find(x=>x.id===p.baseAbilityId)):p.abilities.find(x=>x.id===p.abilityId))?.nameEn||""),"Level: 50"];
   const ev=Object.entries(p.ev||{}).filter(x=>x[1]>0);
   if(ev.length)lines.push("EVs: "+ev.map(([k,v])=>v+" "+evNames[k]).join(" / "));
   lines.push(nature+" Nature");
