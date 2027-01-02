@@ -1103,7 +1103,7 @@
       "nameEn": "Pikachu",
       "formLabel": null,
       "habitats": [
-        3
+        1
       ],
       "isMega": false,
       "introducedIn": "M-A",
@@ -1194,7 +1194,7 @@
       "nameEn": "Raichu",
       "formLabel": null,
       "habitats": [
-        3
+        1
       ],
       "isMega": false,
       "introducedIn": "M-A",
@@ -1291,7 +1291,7 @@
       "nameEn": "Raichu (Alolan Form)",
       "formLabel": null,
       "habitats": [
-        3
+        1
       ],
       "isMega": false,
       "introducedIn": "M-A",
@@ -2139,7 +2139,7 @@
       "nameEn": "Mega Raichu X",
       "formLabel": "Mega-Raichu X",
       "habitats": [
-        3
+        1
       ],
       "isMega": true,
       "introducedIn": "M-A",
@@ -2235,7 +2235,7 @@
       "nameEn": "Mega Raichu Y",
       "formLabel": "Mega-Raichu Y",
       "habitats": [
-        3
+        1
       ],
       "isMega": true,
       "introducedIn": "M-A",
